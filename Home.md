@@ -44,9 +44,8 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
 
 **Table of contents:**
 
-* Introduction:
+* Background information:
   - [Voice Solutions Overview](Voice-Solutions-Overview)
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
-  - [Pigeon Voice Server Overview](Pigeon-Voice-Server-Overview)
 * Pigeon Voice Training:
   - [Pigeon Voice Training Prerequisites](Pigeon-Voice-Training-Prerequisites)
