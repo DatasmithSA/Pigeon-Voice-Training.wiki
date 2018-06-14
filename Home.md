@@ -16,7 +16,6 @@ Example of a Voice agent responding to a login request from the device:
 
 
 
-
     public class LutLoginAgent : PVLutAgentBase
     {
         #region Methods
