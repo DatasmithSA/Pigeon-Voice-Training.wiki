@@ -14,13 +14,11 @@ The Pigeon Voice Server provides an easy and flexible way to integrate Vocollect
 
     public class LutLoginAgent : PVLutAgentBase
     {
-        #region Methods
-
         public override void Process(PVLutResponse response)
         {
             try
             {
-                GetInputParameters(response.Request, out string password);
+                string password = response.Request[0];
                 AgentsDBContext.Create().Login(response.Request.OperatorId, password);
                 response.AddRecord(new List<string>() { 0.ToString(), string.Empty });
             }
@@ -31,17 +29,6 @@ The Pigeon Voice Server provides an easy and flexible way to integrate Vocollect
                 throw ex;
             }
         }
-
-        private void GetInputParameters(PVSocketRequest request, out string password)
-        {
-            if (request.InputRecordFieldValues.Count != 1)
-            {
-                throw new Exception(string.Format("Invalid number of inputs supplied to {0}.", request.CommandName));
-            }
-            password = request[0];
-        }
-
-        #endregion //Methods
     }
 `
 
