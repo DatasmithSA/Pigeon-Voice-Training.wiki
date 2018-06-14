@@ -1,1 +1,5 @@
-foo
+Vocollect are the providers of both hardware and software products to enable the implementations of voice solutions. The solutions are brought to market and implemented by Vocollect partners i.e. VARs (Valued Added Resellers). The partners develop the customised voice solutions for end customers (warehouses) by providing professional services. The following software is required to be developed for each voice solution:
+
+* Voice Application: is the client application running on the device, which contains the dialog flow i.e. the dialog between the device and the operator. The dialog remains static: certain prompts are spoken to the operator and the operator is expected to provide one or more expected responses.
+* Server Integration: the voice application will require certain data from the server as well as to send data back to the server i.e. a list of picks to be completed for an order, or for for a pick confirmation to be sent back to the server. Integration engineers will be required to write code in order to handle the requests from the Vocollect devices, query the WMS and provide responses back to the device.
+
