@@ -8,4 +8,4 @@ These Pigeon Voice Server plugins are referred to as agents. The agents are deve
 
 * [Vocollect Voice Applications Overview](Vocollect-Voice-Applications-Overview)
 * [Pigeon Voice Server Overview](Pigeon-Voice-Server-Overview)
-* [Prerequisites](Prerequisites)
+* [Pigeon Voice Training Prerequisites](Pigeon-Voice-Training-Prerequisites)
