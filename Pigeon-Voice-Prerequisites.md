@@ -1,0 +1,1 @@
+In order to run the Pigeon Voice Demo Agents, you will need a few prerequisites. Some of the prerequisites can be found in this repository, while others can only be attained by contacting the Datasmith.
