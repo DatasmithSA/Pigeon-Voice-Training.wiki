@@ -10,14 +10,14 @@ Vocollect are the providers of both hardware and software products to enable the
 
 **Software:** Vocollect provide a multitude of software products:
 * Voice engines:
-  - Voice Client:
-  - Voice Catalyst:
+  - **Voice Client**:
+  - **Voice Catalyst**:
 * Device & Operator Management Software: 
   - Voice Console: 
 * Software Development Tools:
-  - Task Builder: 
-  - Voice Artisan:
+  - **Task Builder**: 
+  - **Voice Artisan**:
 * Voice applications: 
-  - Voice Direct:
-  - Voice Direct ERP for SAP
-  - VIO (Voice Interface Objects): 
+  - **Voice Direct**:
+  - **Voice Direct ERP for SAP**: 
+  - **VIO (Voice Interface Objects)**: 
