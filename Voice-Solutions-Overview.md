@@ -7,6 +7,8 @@ Every warehouse has multiple other processes, such as receiving, replenishment a
 * The blue nodes depict that the device is saying to to operator.
 * The red links depict what the operator is speaking back to the device.
 * The red square depicts a call from the device to the Pigeon Voice Server e.g. download the picks for an order, or send a pick confirmation once the picker has confirmed a pick as completed. The Pigeon Voice Server in turn makes a call to the customer's WMS/ERP system which is handled by custom Pigeon agents.
+* Various exceptions can be handled too, such as short or over picks.
+* Furthermore, the operator can be allowed to request the description, location and other information from the device, as well as request to print a label which would be integrated with a Bluetooth printer.
 
 [[/images/Sample-Dialog-Flow.png]]
 
