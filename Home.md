@@ -6,6 +6,10 @@ The Pigeon Voice Server provides an easy and flexible way to integrate Vocollect
 
 These Pigeon Voice Server plugins are referred to as agents. The agents are developed by implementing the Pigeon Voice SDK and can be coded in any Microsoft .NET based programming language such as C# or VB.NET.
 
+**Who the Pigeon Voice Server and training is for**:
+* **WMS vendors:** that would like to voice enable their WMS and handling all the server-side code themselves without requiring a Vocollect certified implementation specialists to perform the integration.
+* **Vocollect Partners:** that are interested in a middleware server allowing them to easily perform flexible integrations into any WMS/ERP without requiring fairly large R&D efforts by dealing with the complexities of handling proprietary Vocollect messages to and from devices.
+
 **Table of contents:**
 
 * Introduction:
