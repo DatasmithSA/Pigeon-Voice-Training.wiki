@@ -1,4 +1,4 @@
-[[/images/Pigeon-Logo.png]]
+[[/images/Pigeon-Logo-Small.png]]
 
 For each given Voice solution to an end customer, the following custom software is required to be developed:
 
