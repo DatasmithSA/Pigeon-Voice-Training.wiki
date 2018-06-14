@@ -21,7 +21,8 @@ Example of a Voice agent responding to a login request from the device:
         {
             try
             {
-                GetInputParameters(response.Request, out string password);
+
+                string password = response.Request[0];
                 AgentsDBContext.Create().Login(response.Request.OperatorId, password);
                 response.AddRecord(new List<string>() { 0.ToString(), string.Empty });
             }
@@ -31,15 +32,6 @@ Example of a Voice agent responding to a login request from the device:
                 response.AddRecord(new List<string>() { 1.ToString(), ex.Message });
                 throw ex;
             }
-        }
-
-        private void GetInputParameters(PVSocketRequest request, out string password)
-        {
-            if (request.InputRecordFieldValues.Count != 1)
-            {
-                throw new Exception(string.Format("Invalid number of inputs supplied to {0}.", request.CommandName));
-            }
-            password = request[0];
         }
 
         #endregion //Methods
