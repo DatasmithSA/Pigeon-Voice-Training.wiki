@@ -12,7 +12,7 @@ These Pigeon Voice Server plugins are referred to as agents. The agents are deve
 
 Example of a Voice agent responding to a login request from the device:
 
-`    public class LutLoginAgent : PVLutAgentBase
+`public class LutLoginAgent : PVLutAgentBase
     {
         #region Methods
 
@@ -39,7 +39,10 @@ Example of a Voice agent responding to a login request from the device:
                 throw new Exception(string.Format("Invalid number of inputs supplied to {0}.", request.CommandName));
             }
             password = request[0];
-        }`
+        }
+
+        #endregion //Methods
+    }`
 
 **Table of contents:**
 
