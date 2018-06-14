@@ -1,5 +1,3 @@
-[[/images/Pigeon-Logo-Small.png]]
-
 For each given Voice solution to an end customer, the following custom software is required to be developed:
 
 * **Voice Application**: is the client application running on the device, which contains the dialog flow i.e. the dialog between the device and the operator. The dialog remains static: certain prompts are spoken to the operator and the operator is expected to provide one or more expected responses. 
