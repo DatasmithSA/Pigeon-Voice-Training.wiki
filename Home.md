@@ -7,8 +7,39 @@ The Pigeon Voice Server provides an easy and flexible way to integrate Vocollect
 These Pigeon Voice Server plugins are referred to as agents. The agents are developed by implementing the Pigeon Voice SDK and can be coded in any Microsoft .NET based programming language such as C# or VB.NET.
 
 **Who the Pigeon Voice Server and training is for**:
-* **WMS vendors:** that would like to voice enable their WMS and handling all the server-side code themselves without requiring a Vocollect certified implementation specialists to perform the integration.
-* **Vocollect Partners:** that are interested in a middleware server allowing them to easily perform flexible integrations into any WMS/ERP without requiring fairly large R&D efforts by dealing with the complexities of handling proprietary Vocollect messages to and from devices.
+* **WMS vendors:** that would like to voice enable their WMS and would prefer to handle all the server-side code themselves without requiring Vocollect certified implementation specialists to perform the integration.
+* **Vocollect Partners:** that are interested in a middleware server that enables them to easily perform flexible integrations into any WMS/ERP without requiring fairly large R&D efforts i.e. by dealing with the complexities of handling proprietary Vocollect messages to and from devices. The code required to handle a message from the device and supply response can be trimmed down to a few lines of code, which can be written in a few minutes.
+
+Example of a Voice agent responding to a login request from the device:
+
+`    public class LutLoginAgent : PVLutAgentBase
+    {
+        #region Methods
+
+        public override void Process(PVLutResponse response)
+        {
+            try
+            {
+                GetInputParameters(response.Request, out string password);
+                AgentsDBContext.Create().Login(response.Request.OperatorId, password);
+                response.AddRecord(new List<string>() { 0.ToString(), string.Empty });
+            }
+            catch (Exception ex)
+            {
+                response.Records.Clear();
+                response.AddRecord(new List<string>() { 1.ToString(), ex.Message });
+                throw ex;
+            }
+        }
+
+        private void GetInputParameters(PVSocketRequest request, out string password)
+        {
+            if (request.InputRecordFieldValues.Count != 1)
+            {
+                throw new Exception(string.Format("Invalid number of inputs supplied to {0}.", request.CommandName));
+            }
+            password = request[0];
+        }`
 
 **Table of contents:**
 
