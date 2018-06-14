@@ -6,6 +6,8 @@ Vocollect are the providers of both hardware and software products to enable the
 
 [[/images/A700.png]] [[/images/SRX2.png]]
 
+
+
 **Software:** Vocollect provide a multitude of software products:
 * Voice engines:
   - Voice Client:
