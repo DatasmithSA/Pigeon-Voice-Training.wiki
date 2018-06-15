@@ -46,7 +46,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
 
 **Table of contents:**
 
-* Background information:
+* Voice Technology Overview:
   - [Voice Solutions Overview](Voice-Solutions-Overview)
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
   - [Vocollect Device to Server Communication](Vocollect-Device-to-Server-Communication)
