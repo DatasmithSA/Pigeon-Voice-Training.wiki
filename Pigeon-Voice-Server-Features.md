@@ -27,4 +27,11 @@ side integrators to handle requests from Voice Direct.
     - Device Requests
     - Server Responses
     - Server Activity
-* **SDK**: the Pigeon Voice SDK allows for easy interaction with the Pigeon Voice Server, such as to handle message requests from voice devices by developing custom agents, or firing off emails alerts, or logging to the Pigeon database etc.
+* **SDK**: the .NET Pigeon Voice SDK allows for easy interaction with the Pigeon Voice Server.
+  - Develop custom .NET custom agents in C# or VB.BET
+  - Entity context for easy DB access without SQL queries needed
+  - Email Notifier: for firing emails from the custom agents.
+  - Sockets library that can be extended to customize device socket requests/responses.
+  - WebClient wrapper to easily consume the web service from .NET.
+* **Predefined Server Responses:** enabling predefined responses to be pre-populated into the Pigeon Voice Server's database allowing the server to be run without without having to develop any custom agents, nor requiring requiring a WMS to integrate into. This is useful for voice demo purposes.
+* Database REST API: for 3rd party applications to integrate with the Pigeon Voice Server to query logs and populate default server responses and manage any data within the Pigeon Voice database.
