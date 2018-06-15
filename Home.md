@@ -52,3 +52,5 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
   - [Vocollect Device to Server Communication](Vocollect-Device-to-Server-Communication)
 * Pigeon Voice Training:
   - [Pigeon Voice Training Prerequisites](Pigeon-Voice-Training-Prerequisites)
+* Contact Datasmith:
+  - [Contact](Contact)
