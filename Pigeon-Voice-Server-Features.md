@@ -22,7 +22,7 @@ side integrators to handle requests from Voice Direct.
   - Configure all server settings
   - View Connected Devices
   - Licensing
-  - Log Viewer:
+  - **Log Viewer:**
     - Exceptions
     - Device Requests
     - Server Responses
