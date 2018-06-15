@@ -51,9 +51,9 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
   - [Vocollect Device to Server Communication](Vocollect-Device-to-Server-Communication)
 * Pigeon Voice Server:
-  - [Pigeon Voice Server Features](Pigeon-Voice-Server-Features)
-  - [Pigeon Voice Server Upcoming Features](Pigeon-Voice-Server-Upcoming-Features)
-  - [Pigeon Voice Server Prerequisites](Pigeon-Voice-Server-Prerequisites)
-  - [Pigeon Voice Server Installation](Pigeon-Voice-Server-Installation)
+  - [Features](Pigeon-Voice-Server-Features)
+  - [Upcoming Features](Pigeon-Voice-Server-Upcoming-Features)
+  - [Prerequisites](Pigeon-Voice-Server-Prerequisites)
+  - [Installation](Pigeon-Voice-Server-Installation)
 * Contact Datasmith:
   - [Contact](Contact)
