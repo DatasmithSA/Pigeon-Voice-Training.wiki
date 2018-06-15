@@ -7,7 +7,7 @@ The following features are planned upcoming features that Datasmith are working 
   - **Idempotent Fields:** flagging request fields to make device requests idempotent i.e. multiple requests with the same values from the same device will be discarded/ignored.
   - **State Management:** server-side per device and/or shared global memory cache.
 * **Configuration Manager:**
-  - **Live trace:** viewing messages as they happen.
+  - **Live trace:** viewing device requests and server responses in realtime even when running the server as a windows service.
   - **Managing the service:** start/stop the service from the Pigeon Configuration Manager.
   - **Viewing and managing connected devices:** delete a device from the list to allow another to connect if devices are being replaced.
   - **Web application:** Create web application version of the Pigeon Configuration Manager.
