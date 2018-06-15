@@ -5,7 +5,7 @@ Message requests from a Vocollect Voice Application or Task can be performed via
   - **ODR (Output Data Record)**: asynchronous request i.e. the device queues the ODR messages and send them to the server when a network connection is available. After confirmation of receipt from the server, the device will delete the ODR of its queue. An ODR is typically used to send a pick confirmation to the server after a picker has completed the pick. The device only requires a reliable network connection when downloading a pick list, but thereafter the picker can continue picking without being blocked until the server responds every time they've completed a pick.
 * **HTTP**: only Voice Applications (compatible with Voice Catalyst only) can perform HTTP requests to a server, in the form of a GET, PUT, POST or DELETE. A REST API needs to be developed on the server in order to accept and respond to HTTP requests from devices. There is no option for asynchronous messaging.
 
-Considerations when choosing a protocol: 
+LUT/ODR messages over TCP/IP is the recommended option for the following reasons: 
 
 * **Performance**: 
   - **Speed:** Communication over raw TCP/IP messages will always be processed quicker than over HTTP, since HTTP is an extra protocol developed on top of the TCP/IP protocol.
