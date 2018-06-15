@@ -27,7 +27,7 @@ side integrators to handle requests from Voice Direct.
     - Device Requests
     - Server Responses
     - Server Activity
-* **SDK**: the .NET Pigeon Voice SDK allows for easy interaction with the Pigeon Voice Server.
+* **SDK**: the Pigeon Voice SDK allows for easy interaction with the Pigeon Voice Server.
   - Develop custom .NET custom agents in C# or VB.BET
   - Entity context for easy DB access without SQL queries needed
   - Email Notifier: for firing emails from the custom agents.
