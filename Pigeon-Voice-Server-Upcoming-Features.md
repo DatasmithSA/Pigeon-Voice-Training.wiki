@@ -1,4 +1,4 @@
-The following features are planned upcoming features that Datasmith are working on:
+The following features are planned upcoming features that Datasmith are working on for the Pigeon Voice Server:
 
 * **Server:**
   - **Site licensing:** licensing per site instead of per server.
