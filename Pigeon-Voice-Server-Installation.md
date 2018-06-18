@@ -6,5 +6,6 @@ You will receive two files:
 
 **Installation Steps**:
 1. The installer must be executed in as an administrator. To start the installer, right click the "setup.exe" file and click "Run as administrator". 
-2. Follow the default installation wizard prompts, by clicking next on each screen.
-
+2. Select all the default installation wizard's prompts, by clicking next on each screen.
+[[/images/Pigeon-Logo.png]]
+3. 
