@@ -65,6 +65,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
     - [Agents Settings](Pigeon-Voice-Server-Agents-Settings)
     - [Email Settings](Pigeon-Voice-Server-Email-Settings)
     - [UI Settings](Pigeon-Voice-Server-UI-Settings)
+  - [Running the Server](Pigeon-Voice-Server-Running-the-Server)
   - [Log Viewer](Pigeon-Voice-Server-Log-Viewer)
   - [Licensing](Pigeon-Voice-Server-Licensing)
   - [Software Support Plan](Pigeon-Voice-Server-SSP)
