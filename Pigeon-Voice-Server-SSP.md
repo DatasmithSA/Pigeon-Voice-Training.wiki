@@ -6,4 +6,4 @@ Datasmith offers an SSP (Software Support Plan) that can be purchased upfront fo
 
 **N.B. On-site support and training is not included in this SSP. Please [Contact](Contact)**
 
-Contact](Contact) Datasmith for a quote on an SSP contract or on-site support and/or training.
+[Contact](Contact) Datasmith for a quote on an SSP contract or on-site support and/or training.
