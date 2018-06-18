@@ -1,3 +1,5 @@
+Settings related to email notification being sent by the Pigeon Voice Server.
+
 * **Enable Email Notifications:** Whether to enable sending of emails.
 * **Email Type:** The type of SMTP server to use to send emails i.e. Exchange or GMail.
 * **Local Smtp Server:** The hostname or IP address of the Exchange SMTP server.
