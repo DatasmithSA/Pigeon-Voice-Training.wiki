@@ -56,7 +56,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
   - [System Requirements](Pigeon-Voice-Server-System-Requirements)
   - [Installation](Pigeon-Voice-Server-Installation)
   - [Configuration](Pigeon-Voice-Server-Configuration)
+    - [Settings](Pigeon-Voice-Server-Settings)
   - [Licensing](Pigeon-Voice-Server-Licensing)
-  - [Settings](Pigeon-Voice-Server-Settings)
 * Contact Datasmith:
   - [Contact](Contact)
