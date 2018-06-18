@@ -58,6 +58,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
   - [Installation](Pigeon-Voice-Server-Installation)
   - [Configuration](Pigeon-Voice-Server-Configuration)
     - [Settings](Pigeon-Voice-Server-Settings)
+  - [Log Viewer](Pigeon-Voice-Server-Log-Viewer)
   - [Licensing](Pigeon-Voice-Server-Licensing)
 * Contact Datasmith:
   - [Contact](Contact)
