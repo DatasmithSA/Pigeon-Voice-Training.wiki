@@ -17,7 +17,7 @@ In order to install and run the Pigeon Voice Server, the following minimum syste
 
 * **Network Requirements:**
 
-  - Default Ports (these are only default ports, which can be configured using the Pigeon Voice Manager):
+  - Default Ports (can be edited/configured using the Pigeon Voice Manager):
     - 80 (incoming): HTTP REST Service Port
     - 15008 (incoming): TCP/IP LUT Port
     - 15009 (incoming): TCP/IP ODR Port
