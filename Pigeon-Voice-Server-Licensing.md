@@ -1,4 +1,4 @@
-Licensing: due to most customers not providing an internet connection from the voice server, we provide an offline file based licensing.
+Due to most customers not providing an internet connection from the voice server, we provide an offline file based licensing.
 
 * Licensing:
   - Locked per server or per site:
@@ -18,3 +18,5 @@ Licensing: due to most customers not providing an internet connection from the v
    - Restart the Pigeon Voice Server in Console mode to see if the license has been applied successfully. Alternatively, run the Pigeon Voice Server as a Windows Service and view the Windows Event Log to see if the license was applied successfully.
 
 [[/images/Pigeon-Voice-Server-Console.png]]
+
+[[/images/Pigeon-Voice-Server-Windows-Event-Log.png]]
