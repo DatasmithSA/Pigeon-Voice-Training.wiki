@@ -18,4 +18,4 @@ Settings related to email notifications being sent by the Pigeon Voice Server.
 * **Error Email Notification Address:** The email address to which error emails should be sent to.
 * **Email Attachments Directory:** The directory where email attachments will be saved when they are scheduled to be sent later.
 * **Email Recipients:** The email recipients which will get notifications from this system.
-* **Delete Email Attachments After Sending:* Whether or not to delete email attachment files after they have been sent.
+* **Delete Email Attachments After Sending:** Whether or not to delete email attachment files after they have been sent.
