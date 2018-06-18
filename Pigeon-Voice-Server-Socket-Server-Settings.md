@@ -9,4 +9,4 @@ Settings related to the socket server handling LUT and ODR requests from voice d
 * **Socket Server Odr Confirmation Byte Character:** The confirmation character (byte) to respond with to an ODR from a client.
 * **Socket Server Handle Exceptions On Client Connection Accepted:** Whether or not the server will handle exceptions (logging and email notifications) after TCP/IP client connections have been accepted. If set to true, exception handling is optional in your custom agents.
 * **Socket Server Return Response OnLut Agent Exceptions:** Whether or not to return a result to the client when exceptions are thrown by LUT socket agents.
-* **SocketClientDateTimeFormat:** The date time format used in the messages being sent by the client in LUT and ODR messages.
+* **Socket Client Date Time Format:** The date time format used in the messages being sent by the client in LUT and ODR messages.
