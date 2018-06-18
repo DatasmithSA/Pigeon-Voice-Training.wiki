@@ -1,4 +1,4 @@
-Settings related to email notification being sent by the Pigeon Voice Server.
+Settings related to email notifications being sent by the Pigeon Voice Server.
 
 * **Enable Email Notifications:** Whether to enable sending of emails.
 * **Email Type:** The type of SMTP server to use to send emails i.e. Exchange or GMail.
