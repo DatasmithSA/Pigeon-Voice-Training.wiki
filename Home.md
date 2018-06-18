@@ -57,7 +57,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
   - [System Requirements](Pigeon-Voice-Server-System-Requirements)
   - [Installation](Pigeon-Voice-Server-Installation)
   - [Configuration](Pigeon-Voice-Server-Configuration)
-    - [Application Settings](Pigeon-Voice-Server-Application-Settings]
+    - [Application Settings](Pigeon-Voice-Server-Application-Settings)
     - [Logging Settings](Pigeon-Voice-Server-Logging-Settings)
     - [Database Settings](Pigeon-Voice-Server-Database-Settings)
     - [REST Service Settings](Pigeon-Voice-Server-REST-Service-Settings)
