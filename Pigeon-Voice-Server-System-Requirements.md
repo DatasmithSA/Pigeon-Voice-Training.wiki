@@ -9,9 +9,11 @@ In order to install and run the Pigeon Voice Server, the following minimum syste
 
 * **Software Requirements:**
 
-  - Microsoft Windows Server 2008 or 2012 (or better)
+  - Microsoft Windows Server 2008 (32/64-bit) or 2012 (64-bit) (or better)
   - Microsoft .NET Framework 4.5
-  - Microsoft SQL Server 2008, 2012 or 2014 (or better)
+    - [Download Microsoft .NET Framework 4.5](https://www.microsoft.com/en-za/download/details.aspx?id=30653)
+  - Microsoft SQL Server 2008, 2012 or 2014 (or better): 
+    - [Download Microsoft SQL Server 2012 Express](https://www.microsoft.com/en-za/download/details.aspx?id=29062)
 
 * **Network Requirements:**
 
