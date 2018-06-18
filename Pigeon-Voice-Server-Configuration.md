@@ -7,5 +7,9 @@ The Pigeon Voice Manager can be accessed from either the shortcut placed on the 
 * **Settings File Path:** field allows you to open a different copy of a file, or point the Pigeon Voice Manager to the correct file path of the PigeonVoiceServerSettings.xml.
 * **Search:** field allows you to search through all the settings for the server or through the settings of a selected component.
 * **Components:** the settings for the server are grouped per component on the "Components" tree view on the left hand side. Clicking on a component will list only the settings for that component.
+* **Log:** button opens the Log Viewer window allowing you to enter a date range and then clicking "Search" which will display all the log entries i.e. server activity, device requests, server responses etc.
+[[/images/manager/PigeonVoiceServer-Manager-Log.png]]
 
-* **Settings**: 
+* **Settings**:
+
+  - 
