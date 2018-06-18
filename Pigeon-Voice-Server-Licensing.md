@@ -16,3 +16,5 @@ Licensing: due to most customers not providing an internet connection from the v
     - Once receiving the patched license, overwrite old license in the Pigeon Voice Server's executable directory:
       - **C:\Program Files (x86)\Datasmith\Pigeon Voice Server\BinaryLock.lic**
    - Restart the Pigeon Voice Server in Console mode to see if the license has been applied successfully. Alternatively, run the Pigeon Voice Server as a Windows Service and view the Windows Event Log to see if the license was applied successfully.
+
+[[/images/Pigeon-Voice-Server-Console.png]]
