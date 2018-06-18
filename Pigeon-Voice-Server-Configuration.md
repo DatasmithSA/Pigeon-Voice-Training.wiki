@@ -1,4 +1,10 @@
-The **Pigeon Voice Manager** application is used to configure the Pigeon Voice Server. After having installed the Pigeon Voice Server, open the "Pigeon Voice Manager" from either the Start Menu or from the Desktop.
+The **Pigeon Voice Manager** application is used to edit all the settings in the Pigeon Voice Server settings file: **PigeonVoiceServerSettings.xml** 
+
+The Pigeon Voice Manager can be accessed from either the shortcut placed on the Start Menu or from the Desktop.
 
 [[/images/manager/PigeonVoiceServer-Manager.png]]
+
+* **Components:** the settings for the server are grouped per category on the "Components" tree view. Clicking on a component will list only the settings for that category/component.
+* **Settings File Path:** field allows you to open a different copy of a file, or point the Pigeon Voice Manager to the correct file path of the PigeonVoiceServerSettings.xml. 
+* **Search:** field allows you to search through all the settings for the server or through the settings of a selected category.
 
