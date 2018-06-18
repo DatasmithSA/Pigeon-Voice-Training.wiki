@@ -11,7 +11,7 @@ Vocollect are the providers of both hardware and software products to enable the
 **Software:** Vocollect provide a multitude of software products:
 * Voice engines: Vocollect voice engines provide the only voice recognition technology in world that allow for speaker dependant voice recognition i.e. an operator records their words prior to usage and the voice recognition is performed against their own recorded voice. Hence eliminating the typical issue of people with varying accents not being understood by the voice recognition engine.
   - **Voice Client**: the first generation voice engine provided by Vocollect that encapsulates a voice recognition engine as well as a TTS (Text-To-Speech) engine. It also provides a framework for sending and receiving messages between the device and a server application. 
-  - **Voice Catalyst**: the second generation voice engine that improves on its voice recognition quality as well as provides many other great features.
+  - **Voice Catalyst**: the second generation voice engine that improves on its voice recognition quality with adaptive voice recognition as well as as provides many other great features.
 * Device & Operator Management Software: 
   - **Voice Console**: a website that allows administrators and warehouse supervisors to manage all devices, operators and device voice applications across multiple warehouses.
 * Software Development Tools:
