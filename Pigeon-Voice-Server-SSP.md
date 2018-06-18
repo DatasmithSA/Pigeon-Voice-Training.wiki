@@ -2,4 +2,6 @@ Datasmith offers an SSP (Software Support Plan) that can be purchased upfront fo
 
 * **Software Updates:** with latest features, bug fixes etc.
 * **Remote Support:** telephonic or email support for assistance with any technical issues, questions etc. regarding Pigeon Voice.
-* **Training:** complete training offered on installing, configuring and developing agents with the Pigeon Voice Server.
+* **Training:** remote training offered on installing, configuring and developing agents with the Pigeon Voice Server.
+
+N.B. for on-site support and training please [Contact](Contact) Datasmith for a quote.
