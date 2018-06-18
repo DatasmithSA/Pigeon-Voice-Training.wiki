@@ -67,5 +67,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
     - [UI Settings](Pigeon-Voice-Server-UI-Settings)
   - [Log Viewer](Pigeon-Voice-Server-Log-Viewer)
   - [Licensing](Pigeon-Voice-Server-Licensing)
+  - [Software Support Plan](Pigeon-Voice-Server-SSP)
+  - [Part Numbers](Pigeon-Voice-Server-Part-Numbers)
 * Contact Datasmith:
   - [Contact](Contact)
