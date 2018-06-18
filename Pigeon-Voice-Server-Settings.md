@@ -30,6 +30,6 @@ The following settings can be configured for the Pigeon Voice Server using the P
   - **Rest Service Audit Service Calls:** Whether to audit (log) calls on this web service.
   - **Rest Handle Exceptions On Client Connection Accepted:** Whether or not the server will handle exceptions (logging and email notifications) after HTTP client connections have been accepted. If set to true, exception handling is optional in your custom agents.
   - **Rest Return Response On Agent Exceptions:** Whether or not to return a result to the client when exceptions are thrown by web agents.
-  - **RestClientDateTimeFormat:** The date time format used in the messages being sent by the client in web requests.
+  - **Rest Client Date Time Format:** The date time format used in the messages being sent by the client in web requests.
   - **Include Type Names In Json Response:** Whether or not to include the type names in the JSON serialized responses from the web service.
 * **Socket Server:** settings related to the socket server handling LUT and ODR requests from voice devices.
