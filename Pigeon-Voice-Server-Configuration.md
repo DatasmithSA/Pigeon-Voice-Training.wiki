@@ -16,4 +16,4 @@ As an example, the first settings that will need to be configured will be the Da
 
 Click the OK button to apply the setting changes. Click the save icon to save all the settings have been edited.
 
-**N.B. changes to the server's settings will only be applied after restarting the **Pigeon Voice Service** by either running it as a Windows Service or as a Console application.
+**N.B. changes to the server's settings will only be applied after restarting the Pigeon Voice Service by either running it as a Windows Service or as a Console application.**
