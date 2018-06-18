@@ -53,7 +53,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
 * Pigeon Voice Server:
   - [Features](Pigeon-Voice-Server-Features)
   - [Upcoming Features](Pigeon-Voice-Server-Upcoming-Features)
-  - [Prerequisites](Pigeon-Voice-Server-Prerequisites)
+  - [System Requirements](Pigeon-Voice-Server-System-Requirements)
   - [Installation](Pigeon-Voice-Server-Installation)
   - [Settings](Pigeon-Voice-Server-Settings)
 * Contact Datasmith:
