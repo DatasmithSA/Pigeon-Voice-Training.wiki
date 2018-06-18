@@ -16,4 +16,6 @@ You will receive the following files:
 [[/images/installation/04-PigeonVoiceServer-Installation.png]]
 3. Restore the PigeonVoice.bak database to Microsoft SQL Server. 
 4. Create a Login on Microsoft SQL Server that will grant the Pigeon Voice Server access to the database.
-5. Use the Pigeon Voice Manager as described in the [Configuration](Pigeon Voice Server Configuration) page, to modify the Database Connection String on the Pigeon Voice Server in order to point it to the PigeonVoice database using the Login created in the previous step.
+5. Use the Pigeon Voice Manager as described in the [Configuration](Pigeon-Voice-Server-Configuration) page, to modify the Database Connection String on the Pigeon Voice Server in order to point it to the PigeonVoice database using the Login created in the previous step.
+
+[[/images/manager/PigeonVoiceServer-Manager-Database.png]]
