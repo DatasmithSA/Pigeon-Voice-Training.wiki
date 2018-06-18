@@ -57,7 +57,15 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
   - [System Requirements](Pigeon-Voice-Server-System-Requirements)
   - [Installation](Pigeon-Voice-Server-Installation)
   - [Configuration](Pigeon-Voice-Server-Configuration)
-    - [Settings](Pigeon-Voice-Server-Settings)
+    - Settings:
+      - [Application](Pigeon-Voice-Server-Application-Settings]
+      - [Logging](Pigeon-Voice-Server-Logging-Settings)
+      - [Database](Pigeon-Voice-Server-Database-Settings)
+      - [REST Service](Pigeon-Voice-Server-REST-Service-Settings)
+      - [Socket Server](Pigeon-Voice-Server-Socket-Server-Settings)
+      - [Agents](Pigeon-Voice-Server-Agents-Settings)
+      - [Email](Pigeon-Voice-Server-Email-Settings)
+      - [UI](Pigeon-Voice-Server-UI-Settings)
   - [Log Viewer](Pigeon-Voice-Server-Log-Viewer)
   - [Licensing](Pigeon-Voice-Server-Licensing)
 * Contact Datasmith:
