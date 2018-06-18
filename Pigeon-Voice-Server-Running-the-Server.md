@@ -5,3 +5,14 @@ The Pigeon Voice Server can be executed as either a console application for Wind
   - Look for the **Pigeon Voice Service**.
   - Right click the service and click "Start" to start it.
 [[/images/Pigeon-Voice-Server-Windows-Service.png]]
+* **Console Mode:** running the Pigeon Voice Server as a console application is useful for viewing device requests and server responses at real time for troubleshooting. Furthermore, it can be started by Visual Studio while debugging the custom agents, thereby allowing to attach your agents library to the running Pigeon Voice Server process to debug your agents. In order to run the server in console mode:
+  - Open a Windows Command Prompt as Administrator: right click the command prompt from the Windows Start menu and click "Run as administrator".
+  - Navigate in the command prompt to the Pigeon Voice Server's installation directory by typing:
+    - **cd "C:\Program Files (x86)\Datasmith\Pigeon Voice Server"**
+  - Start the server executing the Pigeon Voice Service executable with the /start switch:
+    - **Pigeon.Voice.Service.exe /start**
+  - If a valid license has been copied to this directory, the license Pigeon Voice Server will start up and display the license information.
+[[/images/Pigeon-Voice-Server-Console.png]]
+  - As devices are connecting to the server, you will be able to see their requests and the server's responses running being written to the console. **N.B. The server will only write to this console of the "Log To Console" settings is enabled.**
+  - The server can stopped at any time by simply pressing any key.
+[[/images/Pigeon-Voice-Server-Console-Stopped.png]]
