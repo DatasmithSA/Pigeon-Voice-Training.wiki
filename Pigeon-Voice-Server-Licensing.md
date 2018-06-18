@@ -6,7 +6,7 @@ Licensing: due to most customers not providing an internet connection from the v
   - **Demo License** available.
   - **License Acquisition:**
     - License is created when first starting the Pigeon Voice Server on the customer's machine
-    - Customer copies BinaryLock.lic license file and sends it to Datasmith. [Contact](Contact)
+    - Customer copies BinaryLock.lic license file and sends it to Datasmith. [Contact](Contact) Datasmith.
     - Datasmith patches the license with:
       - Customer name
       - CAL Count
