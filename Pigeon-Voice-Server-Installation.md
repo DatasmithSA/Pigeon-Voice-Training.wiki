@@ -11,4 +11,3 @@ You will receive two files:
 [[/images/installation/02-PigeonVoiceServer-Installation.png]]
 [[/images/installation/03-PigeonVoiceServer-Installation.png]]
 [[/images/installation/04-PigeonVoiceServer-Installation.png]]
-
