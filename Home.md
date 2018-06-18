@@ -51,7 +51,7 @@ N.B. Due to Vocollect wanting to maintain a high standard of implementations, on
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
   - [Vocollect Device to Server Communication](Vocollect-Device-to-Server-Communication)
 * Pigeon Voice Server:
-  - [Architecture](Pigeon Voice Server Architecture)
+  - [Architecture](Pigeon-Voice-Server-Architecture)
   - [Features](Pigeon-Voice-Server-Features)
   - [Upcoming Features](Pigeon-Voice-Server-Upcoming-Features)
   - [System Requirements](Pigeon-Voice-Server-System-Requirements)
