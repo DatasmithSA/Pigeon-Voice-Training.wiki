@@ -28,5 +28,19 @@
 * Pigeon Agents Development:
   - [System Requirements](Pigeon-Agents-Development-System-Requirements)
   - [Environment Setup](Pigeon-Agents-Development-Environment-Setup)
+  - [Creating Agents Library](Pigeon-Agents-Development-Agents-Library)
+    - [LUT Agent](Pigeon-Agents-Development-LUT-Agent)
+    - [ODR Agent](Pigeon-Agents-Development-ODR-Agent)
+    - [Web Agent](Pigeon-Agents-Development-Web-Agent)
+  - [Running Agents](Pigeon-Agents-Development-Running-Agents)
+  - [Debugging Agents](Pigeon-Agents-Development-Debugging-Agents)
+* Pigeon Agents Demo:
+  - [Database](Pigeon-Agents-Development-Demo-Database)
+  - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
+  - [Login Agent](Pigeon-Agents-Development-Demo-Login-Agent)
+  - [Pick List Agent](Pigeon-Agents-Development-Demo-Pick-List-Agent)
+  - [Pick Items Agent](Pigeon-Agents-Development-Demo-Pick-Items-Agent)
+  - [Confirm Pick Agent](Pigeon-Agents-Development-Demo-Confirm-Pick-Agent)
+  - [Log Off Agent](Pigeon-Agents-Development-Demo-Log-Off-Agent)
 * Contact Datasmith:
   - [Contact](Contact)
