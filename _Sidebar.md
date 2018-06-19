@@ -1,6 +1,6 @@
 **Table of contents:**
 
-* [Home](Home)
+[Home](Home)
 
 * Voice Technology Overview:
   - [Voice Solutions Overview](Voice-Solutions-Overview)
