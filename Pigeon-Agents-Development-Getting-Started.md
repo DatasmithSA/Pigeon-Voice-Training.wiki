@@ -10,5 +10,4 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
   - Windows 7 SP1 (with latest Windows Updates): Home Premium, Professional, Enterprise, Ultimate
     - Windows 10
 
-* **Test/Debugging**: for simply coding the agents, you will need the following components:
-  - 
+* **Test/Debugging** for simply coding the agents, you will need the following components:
