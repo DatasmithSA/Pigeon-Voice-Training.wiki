@@ -25,6 +25,6 @@
   - [Software Support Plan](Pigeon-Voice-Server-SSP)
   - [Part Numbers](Pigeon-Voice-Server-Part-Numbers)
 * Pigeon Agents Development:
-  - [Development System Requirements](Pigeon-Agents-Development-System-Requirements)
+  - [System Requirements](Pigeon-Agents-Development-System-Requirements)
 * Contact Datasmith:
   - [Contact](Contact)
