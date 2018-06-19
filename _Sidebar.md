@@ -3,7 +3,7 @@
 * Voice Technology Overview:
   - [Voice Solutions Overview](Voice-Solutions-Overview)
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
-  - [Vocollect Device to Server Communication](Vocollect-Device-to-Server-Communication)
+  - [Device to Server Communication](Vocollect-Device-to-Server-Communication)
 * Pigeon Voice Server:
   - [Architecture](Pigeon-Voice-Server-Architecture)
   - [Features](Pigeon-Voice-Server-Features)
