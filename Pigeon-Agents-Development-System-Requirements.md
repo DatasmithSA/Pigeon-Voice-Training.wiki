@@ -19,10 +19,8 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
         - Hard disk space: up to 130 GB of available space, depending on features installed; typical installations require 20-50 GB of free space.
         - Hard disk speed: to improve performance, install Windows and Visual Studio on a solid state drive (SSD).
         - Video card that supports a minimum display resolution of 720p (1280 by 720); Visual Studio will work best at a resolution of WXGA (1366 by 768) or higher.
-
   - **Microsoft SQL Server 2008, 2012 or 2014 (or better):** 
     - [Download Microsoft SQL Server 2012 Express](https://www.microsoft.com/en-za/download/details.aspx?id=29062)
   - **Additional Requirements:** 
     - Administrator rights are required to run the Pigeon Voice Server as a console application. 
-
 * **Test/Debugging:** for testing the debugging the Pigeon Voice Agents.
