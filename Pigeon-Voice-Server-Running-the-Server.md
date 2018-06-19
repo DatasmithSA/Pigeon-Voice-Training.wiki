@@ -13,6 +13,6 @@ The Pigeon Voice Server can be executed as either a console application for Wind
     - **Pigeon.Voice.Service.exe /start**
   - If a valid license has been copied to this directory, the license Pigeon Voice Server will start up and display the license information.
 [[/images/Pigeon-Voice-Server-Console.png]]
-  - As devices are connecting to the server, you will be able to see their requests and the server's responses running being written to the console. **N.B. The server will only write to this console of the "Log To Console" settings is enabled.**
-  - The server can stopped at any time by simply pressing any key.
+  - As devices are connecting to the server, you will be able to see their requests and the server's responses being written to the console. **N.B. The server will only write these entries to the console if the **Log To Console** settings is enabled.**
+  - The server can stopped at any time by pressing any key.
 [[/images/Pigeon-Voice-Server-Console-Stopped.png]]
