@@ -22,6 +22,7 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
     - Visual Studio 2017 (recommended): [https://www.visualstudio.com/vs/](https://www.visualstudio.com/vs/)
     - Visual Studio 2012, 2013 or 2015: [https://www.visualstudio.com/vs/older-downloads/](https://www.visualstudio.com/vs/older-downloads/)
   - **Pigeon Voice Server:** [Contact](Contact) Datasmith for the latest version of Pigeon Voice Server.
+    - **Pigeon Voice Database:** a backup of the Pigeon Voice Server's database will be provided with the installer from Datasmith: **PigeonVoice.bak**
     - **Pigeon Voice SDK:** can be copied/referenced from the Pigeon Voice Server's installation folder: "C:\Program Files (x86)\Datasmith\Pigeon Voice Server\". You will need the following assemblies to be referenced in your project:
       - **Pigeon.Voice.SDK.dll**
       - **Pigeon.Voice.SDK.WinForms.Base.dll**
