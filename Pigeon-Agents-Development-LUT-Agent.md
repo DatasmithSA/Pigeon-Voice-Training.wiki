@@ -10,20 +10,7 @@ In this example we will create a simple LUT agent that writes out the default re
 4. Override the abstract Process method of the PVLutAgentBase class. It is within this method that your own business logic will be coded for the agent e.g. querying the WMS database or performing a calculation etc.
 5. 
 
-'
-
-
-
-
-
-
-
-
-
-
-
-
-
+'{
 
 namespace Pigeon.Voice.DemoAgentLibrary.TCP_IP
 {
@@ -69,4 +56,4 @@ namespace Pigeon.Voice.DemoAgentLibrary.TCP_IP
 }
 
 
-'
+}'
