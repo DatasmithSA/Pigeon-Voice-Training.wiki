@@ -16,6 +16,6 @@ The Pigeon Voice Agent development starts with creating an agent library in Micr
      - Figlut.Server.Toolkit45.dll
      [[/images/agent-development/Pigeon-Agent-References.png]]
 4. **Agent Namespaces:** The TCP/IP and HTTP agents will need to be separated into different namespaces. Create two folders within the project structure:
-   - **HTTP:** will hold all the web agents.
-   - **TCP_IP:** will hold all the LUT and ODR agents.
+   - **HTTP:** will hold all the Web Agents.
+   - **TCP_IP:** will hold all the LUT and ODR Agents.
      [[/images/agent-development/Pigeon-Agent-Project-Structure.png]]
