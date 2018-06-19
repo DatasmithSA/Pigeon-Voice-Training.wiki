@@ -1,5 +1,7 @@
 **Table of contents:**
 
+* [Home](Home)
+
 * Voice Technology Overview:
   - [Voice Solutions Overview](Voice-Solutions-Overview)
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
