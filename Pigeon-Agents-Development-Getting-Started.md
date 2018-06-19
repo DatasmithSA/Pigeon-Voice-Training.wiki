@@ -8,6 +8,5 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
   - Windows 8.1 (with Update 2919355): Core, Professional, and Enterprise
   - Windows Server 2012 R2 (with Update 2919355): Essentials, Standard, Datacenter
   - Windows 7 SP1 (with latest Windows Updates): Home Premium, Professional, Enterprise, Ultimate
-    - Windows 10
 
 * **Test/Debugging:** for testing the debugging the Pigeon Voice Agents.
