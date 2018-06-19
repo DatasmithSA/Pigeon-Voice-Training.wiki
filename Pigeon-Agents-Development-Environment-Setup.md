@@ -19,9 +19,9 @@ After acquiring all the prerequisites mentioned under [Development System Requir
    - Configuration: follow the steps as outlined in the [Configuration](Pigeon-Voice-Server-Configuration) procedure to configure at the very least the connection string to the database.
 5. **Visual Studio**: install your preferred version of Microsoft Visual Studio that is compatible with development targeting the .NET Framework 4.5. You maybe required to install the .NET Framework 4.5 prior to installing Visual Studio 2017.
 6. **Voice Console:** will need to be installed either by yourself if you are a certified Vocollect partner, or alternatively by a a Vocollect certified partner.
-   - Create an empty database on Microsoft SQL Server that will be used by Voice Console.
-   - Run the Voice Console installer, pointing it to its SQL Server database created in the previous step.
+   - **Voice Console database:** Create an empty database on Microsoft SQL Server that will be used by Voice Console.
+   - **Install:** Run the Voice Console installer, pointing it to its SQL Server database created in the previous step.
    - **Configuring Voice Console**: 
-     - Import Voice Client or Voice Catalyst that will be installed on devices, which will execute the Task or Voice Application.
+     - Import Voice Client or Voice Catalyst that will be installed on the voice devices, which will also be executing the Task or Voice Application.
      - Create a Device Profile
      - Create an Operator
