@@ -7,8 +7,11 @@ In this example we will create a simple LUT agent that writes out the default re
    - using Pigeon.Voice.SDK.AgentBase.TCP_IP;
    - using Pigeon.Voice.SDK.Sockets.LUT;
 3. Inherit from class the from the **PVLutAgentBase** abstract class located in the Pigeon Voice SDK. This marks your agent class as being a LUT Agent.
-4. Override the abstract Process method of the PVLutAgentBase class. It is within this method that your own business logic will be coded for the agent e.g. querying the WMS database or performing a calculation etc.
-5. 
+4. Override the abstract **Process** method of the PVLutAgentBase class. It is within this method that your own business logic will be coded for the agent e.g. querying the WMS database or performing a calculation etc.
+5. The Process method provides a single input parameter, an PVLutResponse object which encapsulates both the response and request details. The PVLutResponse object contains property called Request which holds a **PVSocketRequest** object containing all the request details.
+6. In the example below we write the default request properties to the console for display purposes. These properties are common to all request LUT and ODR requests from voice devices.
+7. The custom properties sent by the Task/Voice Application are held within the Request's **InputRecordFieldValues** property which is simply a list of strings. They can also be accessed directly via an a zero based index on the Request's indexer property e.g. response.Request[0] will return the input record's first field/column.
+8. Resonses records can be added with the **AddRecord** method on the PVLutResponse object. A record is simply a list of strings which will be returned to the device.
 
 '
 
