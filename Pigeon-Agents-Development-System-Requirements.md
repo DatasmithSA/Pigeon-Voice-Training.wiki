@@ -24,3 +24,7 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
   - **Additional Requirements:** 
     - Administrator rights are required to run the Pigeon Voice Server as a console application. 
 * **Test/Debugging:** for testing the debugging the Pigeon Voice Agents.
+  - **Vocollect Voice Console:** if you are a certified Vocollect partner, contact Vocollect for a copy of the latest Voice Console or alternatively, [Contact](Contact) Datasmmith or another certified Vocollect certified partner to:
+    - Install and configure the Voice Console for you.
+    - Provide you with a Voice Console trial license.
+  - **Task/Voice Application**: which will be the device voice application that you are aiming to integrate into a backend system (e.g. WMS). The Vocollect certified Voice partner will develop and provide you with this Task/Voice Application. Should the Task/Voice Application not be ready yet, you can still develop the Voice agents based a predefined technical specification as agreed upon between you and Vocollect certified partner.
