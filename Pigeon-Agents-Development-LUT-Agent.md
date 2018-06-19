@@ -6,7 +6,7 @@ In this example we will create a simple LUT agent that writes out the default re
 2. At the top of the file, add the following using clauses to import the Pigeon Voice SDK namespaces:
    - **using Pigeon.Voice.SDK.AgentBase.TCP_IP;**
    - **using Pigeon.Voice.SDK.Sockets.LUT;**
-3. Inherit from class the from the **PVLutAgentBase** abstract class located in the Pigeon Voice SDK. This marks your agent class as being a LUT Agent.
+3. Inherit from the **PVLutAgentBase** abstract class located in the Pigeon Voice SDK. This marks your agent class as being a LUT Agent.
 4. Override the abstract **Process** method of the PVLutAgentBase class. It is within this method that your own business logic will be coded for the agent e.g. querying the WMS database or performing a calculation etc.
 5. The Process method provides a single input parameter, an PVLutResponse object which encapsulates both the response and request details. The PVLutResponse object contains property called Request which holds a **PVSocketRequest** object containing all the request details.
 6. In the example below we write the default request properties to the console for display purposes. These properties are common to all request LUT and ODR requests from voice devices.
