@@ -1,14 +1,15 @@
 In order to get started with developing Pigeon Voice Agents, you will need the following prerequisites:
 
 * **Software Development**: for simply coding the agents, you will need the following components:
-  - Microsoft Visual Studio that supports the .NET Framework 4.5: 
+  - Microsoft Visual Studio that supports development with the .NET Framework 4.5: 
     - Visual Studio 2017: [https://www.visualstudio.com/vs/](https://www.visualstudio.com/vs/)
     - Visual Studio 2012, 2013 or 2015: [https://www.visualstudio.com/vs/older-downloads/](https://www.visualstudio.com/vs/older-downloads/)
-  - A Windows PC meeting the minimum system requirements for Microsoft Visual Studio 2017: [https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs](https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs) i.e. one of the following operating systems: 
-    - Windows 10 version 1507 or higher: Home, Professional, Education, and Enterprise (LTSB and S are not supported)
-    - Windows Server 2016: Standard and Datacenter
-    - Windows 8.1 (with Update 2919355): Core, Professional, and Enterprise
-    - Windows Server 2012 R2 (with Update 2919355): Essentials, Standard, Datacenter
-    - Windows 7 SP1 (with latest Windows Updates): Home Premium, Professional, Enterprise, Ultimate
+  - A Windows PC meeting the minimum system requirements for one of the above chosen versions of Microsoft Visual Studio:
+    - Microsoft Visual Studio 2017 System Requirements: [https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs](https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs) i.e. one of the following operating systems: 
+      - Windows 10 version 1507 or higher: Home, Professional, Education, and Enterprise (LTSB and S are not supported)
+      - Windows Server 2016: Standard and Datacenter
+      - Windows 8.1 (with Update 2919355): Core, Professional, and Enterprise
+      - Windows Server 2012 R2 (with Update 2919355): Essentials, Standard, Datacenter
+      - Windows 7 SP1 (with latest Windows Updates): Home Premium, Professional, Enterprise, Ultimate
 
 * **Test/Debugging:** for testing the debugging the Pigeon Voice Agents.
