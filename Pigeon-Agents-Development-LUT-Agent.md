@@ -3,7 +3,7 @@ A LUT (Look Up Table) is synchronous message over TCP/IP; meaning that once a vo
 In this example we will create a simple LUT agent that writes out the default request details to the console, as well as the input parameters passed in from the Task/Voice Application. Lastly it will respond to the device with an an output record.
 
 1. Create a new class in the TCP_IP folder and call it: **LutLocationAgent**
-2. At the top of the file, adding the following using clauses to import the Pigeon Voice SDK namespaces:
+2. At the top of the file, add the following using clauses to import the Pigeon Voice SDK namespaces:
    - using Pigeon.Voice.SDK.AgentBase.TCP_IP;
    - using Pigeon.Voice.SDK.Sockets.LUT;
 3. Inherit from class the from the **PVLutAgentBase** abstract class located in the Pigeon Voice SDK. This marks your agent class as being a LUT Agent.
