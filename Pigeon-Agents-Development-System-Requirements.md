@@ -30,3 +30,12 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
   - **Task/Voice Application**: which will be the device voice application that you are aiming to integrate into a backend system (e.g. WMS). This could be Vocollect's Voice Direct Task/Voice Application or a custom Task/Voice Application developed by a Vocollect certified voice partner. Should the Task/Voice Application not be ready yet, you can still develop the Voice agents based a predefined technical specification as agreed upon between you and Vocollect certified partner. Once your agents have been developed, you can then request for the Task/Voice Application in order to perform integration testing.
   - **Vocollect Voice engine:** the voice engine compatible to run the Task/Voice Application i.e. Vocollect Voice Client or Voice Catalyst.
   - **Vocollect Voice Device:** a device compatible with the chosen Vocollect Voice engine.
+  - **Network Requirements:**
+    - **WiFi Router** providing 802.11 wireless connectivity between the voice device and your development PC.
+    - **Ports:** the following ports need to be opened on your network and on development PC. (N.B. the Pigeon Voice Server's ports can be changed using the Pigeon Voice Manager)
+    - 80 (incoming): HTTP REST Service Port
+    - 15008 (incoming): TCP/IP LUT Port
+    - 15009 (incoming): TCP/IP ODR Port
+    - SMTP Ports: 
+      - 21 (outgoing): Exchange SMTP Server Port (if using Microsoft Exchange for emails notifications)
+      - 587 (outgoing): GMail SMTP Server Port (if using GMail for GMail notifications)
