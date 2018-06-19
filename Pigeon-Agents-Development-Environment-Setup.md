@@ -2,7 +2,7 @@ After acquiring all the prerequisites mentioned under [Development System Requir
 
 1. **Database Setup**:
   - Install Microsoft SQL Server
-  - Using Microsoft SQL Server Management Studio, restore the PigeonVoice.bak database to be hosted by your installed instance of Microsoft SQL Server.
+  - Restore the PigeonVoice.bak database onto Microsoft SQL Server, using Microsoft SQL Server Management Studio.
   - Create a Login on Microsoft SQL Server that will grant the Pigeon Voice Server access to the database.
 2. **Pigeon Voice Server:** 
    - Installation: follow the steps as outlined in the [Installation](Pigeon-Voice-Server-Installation) procedure to install the Pigeon Voice Server.
