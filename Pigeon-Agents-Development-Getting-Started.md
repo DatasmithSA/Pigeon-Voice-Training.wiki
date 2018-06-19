@@ -5,11 +5,18 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
     - Visual Studio 2017: [https://www.visualstudio.com/vs/](https://www.visualstudio.com/vs/)
     - Visual Studio 2012, 2013 or 2015: [https://www.visualstudio.com/vs/older-downloads/](https://www.visualstudio.com/vs/older-downloads/)
   - A Windows PC meeting the minimum system requirements for one of the above chosen versions of Microsoft Visual Studio:
-    - Microsoft Visual Studio 2017 System Requirements: [https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs](https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs) i.e. one of the following operating systems: 
-      - Windows 10 version 1507 or higher: Home, Professional, Education, and Enterprise (LTSB and S are not supported)
-      - Windows Server 2016: Standard and Datacenter
-      - Windows 8.1 (with Update 2919355): Core, Professional, and Enterprise
-      - Windows Server 2012 R2 (with Update 2919355): Essentials, Standard, Datacenter
-      - Windows 7 SP1 (with latest Windows Updates): Home Premium, Professional, Enterprise, Ultimate
+    - Microsoft Visual Studio 2017 System Requirements: [https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs](https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs):
+      - Operating System: 
+        - Windows 10 version 1507 or higher: Home, Professional, Education, and Enterprise (LTSB and S are not supported)
+        - Windows Server 2016: Standard and Datacenter
+        - Windows 8.1 (with Update 2919355): Core, Professional, and Enterprise
+        - Windows Server 2012 R2 (with Update 2919355): Essentials, Standard, Datacenter
+        - Windows 7 SP1 (with latest Windows Updates): Home Premium, Professional, Enterprise, Ultimate
+      - Hardware Requirements:
+        - 1.8 GHz or faster processor. Dual-core or better recommended
+        - 2 GB of RAM; 4 GB of RAM recommended (2.5 GB minimum if running on a virtual machine)
+        - Hard disk space: up to 130 GB of available space, depending on features installed; typical installations require 20-50 GB of free space.
+        - Hard disk speed: to improve performance, install Windows and Visual Studio on a solid state drive (SSD).
+        - Video card that supports a minimum display resolution of 720p (1280 by 720); Visual Studio will work best at a resolution of WXGA (1366 by 768) or higher.
 
 * **Test/Debugging:** for testing the debugging the Pigeon Voice Agents.
