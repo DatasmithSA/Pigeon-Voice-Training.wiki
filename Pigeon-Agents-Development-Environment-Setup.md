@@ -17,6 +17,7 @@ After acquiring all the prerequisites mentioned under [Development System Requir
 4. **Pigeon Voice Server:** 
    - Installation: follow the steps as outlined in the [Installation](Pigeon-Voice-Server-Installation) procedure to install the Pigeon Voice Server.
    - Configuration: follow the steps as outlined in the [Configuration](Pigeon-Voice-Server-Configuration) procedure to configure at the very least the connection string to the database.
+
 5. **Visual Studio**: install your preferred version of Microsoft Visual Studio that is compatible with development targeting the .NET Framework 4.5. You maybe required to install the .NET Framework 4.5 prior to installing Visual Studio 2017.
 6. **Voice Console:** will need to be installed either by yourself if you are a certified Vocollect partner, or alternatively by a a Vocollect certified partner.
    - Create an empty database on Microsoft SQL Server that will be used by Voice Console.
