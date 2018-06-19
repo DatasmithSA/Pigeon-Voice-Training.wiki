@@ -4,4 +4,8 @@ The Pigeon Voice Agent development starts with creating an agent library in Micr
 2. Create a new library project and solution:
    - Click, File -> New Project and select the Class Library (.NET Framework) project type.
    - Name the project and solution: **Pigeon.Voice.DemoAgentLibrary**
+   - Ensure that you select the * .NET Framework 4.5 as the target framework.
+
    [[/images/agent-development/Pigeon-Agent-Development-Solution.png]]
+
+3. 
