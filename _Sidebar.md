@@ -29,6 +29,9 @@
   - [System Requirements](Pigeon-Agents-Development-System-Requirements)
   - [Environment Setup](Pigeon-Agents-Development-Environment-Setup)
   - [Agents Library](Pigeon-Agents-Development-Agents-Library)
+  - (LUT Agent)[Pigeon-Agents-Development-LUT-Agent]
+  - (ODR Agent)[Pigeon-Agents-Development-ODR-Agent)
+  - (Web Agent)[Pigeon-Agents-Development-Web-Agent)
 * Pigeon Agents Demo:
   - [Database](Pigeon-Agents-Development-Demo-Database)
   - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
