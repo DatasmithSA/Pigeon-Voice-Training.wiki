@@ -32,6 +32,9 @@ After acquiring all the prerequisites mentioned under [Development System Requir
      - **Ports:** set the Pigeon Voice Server's ports on the Task Package for the Task/Voice Application to connect to:
        - **LUTPort:** port of the Pigeon Voice Server on which it is listening to for LUT message requests.
        - **ODRPort:** port of the Pigeon Voice Server on which it is listening to for ODR message requests.
+       [[/images/voice-console/Voice-Console-Task-Package.png]]
      - **Device Profile:** create a Device Profile by entering the WiFi router connection details i.e. SSID, wireless key, encryption type etc.
-       - Set Voice Console's global IP address or hostname that the devices will be connecting to when connecting to Voice Console.
-       - **Load Device Profile:** to the device profile to a Vocollect Voice device using the serial or USB cable. Wait for the device to reboot and ensure it is connected to the wireless network and Voice Console.
+       - **Voice Console IP Address/Hostname:** set Voice Console's global IP address or hostname that the devices will be connecting to when connecting to Voice Console.
+       - **Load Device Profile:** load the device profile to a Vocollect Voice device using the serial or USB cable. 
+         - Wait for the device to reboot and ensure it is connected to the wireless network and Voice Console.
+         - Load the Operator and Task Package on the device. This will serve as confirmation that the device has authenticated to the Wireless network and can connect to Voice Console running on your development PC.
