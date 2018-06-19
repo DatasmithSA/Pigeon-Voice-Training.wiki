@@ -28,5 +28,6 @@
 * Pigeon Agents Development:
   - [System Requirements](Pigeon-Agents-Development-System-Requirements)
   - [Environment Setup](Pigeon-Agents-Development-Environment-Setup)
+  - [Agents Library](Pigeon-Agents-Development-Agents-Library)
 * Contact Datasmith:
   - [Contact](Contact)
