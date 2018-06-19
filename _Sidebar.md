@@ -27,5 +27,6 @@
   - [Part Numbers](Pigeon-Voice-Server-Part-Numbers)
 * Pigeon Agents Development:
   - [System Requirements](Pigeon-Agents-Development-System-Requirements)
+  - [Environment Setup](Pigeon-Agents-Development-Environment-Setup)
 * Contact Datasmith:
   - [Contact](Contact)
