@@ -22,6 +22,7 @@ After acquiring all the prerequisites mentioned under [Development System Requir
    - **Voice Console database:** Create an empty database on Microsoft SQL Server that will be used by Voice Console.
    - **Install Voice Console:** Run the Voice Console installer, pointing it to its SQL Server database created in the previous step.
    - **Configure Voice Console**: 
-     - **Voice Client/Catalyst:** Import Voice Client or Voice Catalyst that will be installed on the voice devices, which will also be executing the Task or Voice Application.
-     - **Device Profile:** Create a Device Profile
+     - **Voice Engine:** Import Voice Client or Voice Catalyst that will be installed on the voice devices, which will also be executing the Task or Voice Application.
+     - **Device Profile:** Create a Device Profile by entering the WiFi router connection details i.e. SSID, wireless key, encryption type etc.
      - **Operator:** Create an Operator which you will load and use on the voice device.
+     - **Task/Voice Application:** import the Task or Voice Application that has been provided to you by either Vocollect (in case of Voice Direct) or the custom one developed by you/your Vocollect certified partner.
