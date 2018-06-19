@@ -32,7 +32,7 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
   - **Vocollect Voice Device:** a device compatible with the chosen Vocollect Voice engine.
   - **Network Requirements:**
     - **WiFi Router** providing 802.11 wireless connectivity between the voice device and your development PC.
-    - **Ports:** the following ports need to be opened on your network and on development PC. (N.B. the Pigeon Voice Server's ports can be changed using the Pigeon Voice Manager)
+    - **Ports:** the following ports need to be opened on your network and on development PC. (N.B. the Pigeon Voice Server's default ports can be changed using the Pigeon Voice Manager)
     - 80 (incoming): HTTP REST Service Port
     - 15008 (incoming): TCP/IP LUT Port
     - 15009 (incoming): TCP/IP ODR Port
