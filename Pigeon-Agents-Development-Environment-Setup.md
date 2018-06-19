@@ -23,6 +23,15 @@ After acquiring all the prerequisites mentioned under [Development System Requir
    - **Install Voice Console:** Run the Voice Console installer, pointing it to its SQL Server database created in the previous step.
    - **Configure Voice Console**: 
      - **Voice Engine:** Import Voice Client or Voice Catalyst that will be installed on the voice devices, which will also be executing the Task or Voice Application.
-     - **Device Profile:** Create a Device Profile by entering the WiFi router connection details i.e. SSID, wireless key, encryption type etc.
      - **Operator:** Create an Operator which you will load and use on the voice device.
      - **Task/Voice Application:** import the Task or Voice Application that has been provided to you by either Vocollect (in case of Voice Direct) or the custom one developed by you/your Vocollect certified partner.
+     - **Task Package:** create a Task Package for the Task/Voice Application which will provide the configuration.
+     - Host: set the hostname or IP address of the Pigeon Voice Server on the Task Package. The Task/Voice Application will be connecting to this IP address when connecting to the Pigeon Voice Server.
+       - **LUTHost:** hostname or IP address of the Pigeon Voice Server that is listening for LUT message requests.
+       - **ODRHost:** hostname or IP address of the Pigeon Voice Server that is listening for ODR message requests.
+     - Ports: set the Pigeon Voice Server's ports on the Task Package for the Task/Voice Application to connect to:
+       - LUTPort: port of the Pigeon Voice Server on which it is listening to for LUT message requests.
+       - ODRPort: port of the Pigeon Voice Server on which it is listening to for LUT message requests.
+     - **Device Profile:** create a Device Profile by entering the WiFi router connection details i.e. SSID, wireless key, encryption type etc.
+       - Set Voice Console's global IP address or hostname that the devices will be connecting to when connecting to Voice Console.
+       - **Load Device Profile:** to the device profile to a Vocollect Voice device using the serial or USB cable. Wait for the device to reboot and ensure it is connected to the wireless network and Voice Console.
