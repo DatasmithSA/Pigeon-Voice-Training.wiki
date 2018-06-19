@@ -1,11 +1,27 @@
 After acquiring all the prerequisites mentioned under [Development System Requirements](Pigeon-Agents-Development-System-Requirements), you will need to start installing and setting up the development environment. After acquiring and setting up a development PC with Windows, install and configure the rest of the components:
 
-1. **Database Setup**:
+1. **WiFi:** 
+   - Setup a WiFi router, taking into account the SSID, wireless key, encryption etc.
+   - Connect your development machine to the Wiresless network provided by your WiFi router.
+2. **Ports**: open the following ports on your development machine's Windows Firewall and any other firewall present between your development machine and devices:
+   - 80 (incoming): HTTP REST Service Port
+   - 15008 (incoming): TCP/IP LUT Port
+   - 15009 (incoming): TCP/IP ODR Port
+   - SMTP Ports:
+   - 21 (outgoing): Exchange SMTP Server Port (if using Microsoft Exchange for emails notifications)
+   - 587 (outgoing): GMail SMTP Server Port (if using GMail for GMail notifications)
+3. **Database Setup**:
   - Install Microsoft SQL Server
   - Restore the PigeonVoice.bak database onto Microsoft SQL Server, using Microsoft SQL Server Management Studio.
   - Create a Login on Microsoft SQL Server that will grant the Pigeon Voice Server access to the database.
-2. **Pigeon Voice Server:** 
+4. **Pigeon Voice Server:** 
    - Installation: follow the steps as outlined in the [Installation](Pigeon-Voice-Server-Installation) procedure to install the Pigeon Voice Server.
    - Configuration: follow the steps as outlined in the [Configuration](Pigeon-Voice-Server-Configuration) procedure to configure at the very least the connection string to the database.
-4. **Visual Studio**: install your preferred version of Microsoft Visual Studio that is compatible with development targeting the .NET Framework 4.5. You maybe required to install the .NET Framework 4.5 prior to installing Visual Studio 2017.
-5. 
+5. **Visual Studio**: install your preferred version of Microsoft Visual Studio that is compatible with development targeting the .NET Framework 4.5. You maybe required to install the .NET Framework 4.5 prior to installing Visual Studio 2017.
+6. **Voice Console:** will need to be installed either by yourself if you are a certified Vocollect partner, or alternatively by a a Vocollect certified partner.
+   - Create an empty database on Microsoft SQL Server that will be used by Voice Console.
+   - Run the Voice Console installer, pointing it to its SQL Server database created in the previous step.
+   - **Configuring Voice Console**: 
+     - Import Voice Client or Voice Catalyst that will be installed on devices, which will execute the Task or Voice Application.
+     - Create a Device Profile
+     - Create an Operator
