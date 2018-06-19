@@ -2,18 +2,18 @@ In order to get started with developing Pigeon Voice Agents, you will need the f
 
 * **Software Development**: for simply coding the agents, you will need the following components:
   - **Microsoft .NET Framework 4.5:** which is required to install Visual Studio 2017
-  - Microsoft Visual Studio that supports development with the .NET Framework 4.5: 
+  - **Microsoft Visual Studio:** that supports development with the .NET Framework 4.5: 
     - Visual Studio 2017 (recommended): [https://www.visualstudio.com/vs/](https://www.visualstudio.com/vs/)
     - Visual Studio 2012, 2013 or 2015: [https://www.visualstudio.com/vs/older-downloads/](https://www.visualstudio.com/vs/older-downloads/)
-  - A Windows PC meeting the minimum system requirements for one of the above chosen versions of Microsoft Visual Studio:
+  - **Windows PC:** meeting the minimum system requirements for one of the above chosen versions of Microsoft Visual Studio:
     - Microsoft Visual Studio 2017 System Requirements: [https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs](https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs):
-      - Operating System: 
+      - **Operating System:**
         - Windows 10 version 1507 or higher: Home, Professional, Education, and Enterprise (LTSB and S are not supported)
         - Windows Server 2016: Standard and Datacenter
         - Windows 8.1 (with Update 2919355): Core, Professional, and Enterprise
         - Windows Server 2012 R2 (with Update 2919355): Essentials, Standard, Datacenter
         - Windows 7 SP1 (with latest Windows Updates): Home Premium, Professional, Enterprise, Ultimate
-      - Hardware Requirements:
+      - **Hardware Requirements:**
         - 1.8 GHz or faster processor. Dual-core or better recommended
         - 2 GB of RAM; 4 GB of RAM recommended (2.5 GB minimum if running on a virtual machine)
         - Hard disk space: up to 130 GB of available space, depending on features installed; typical installations require 20-50 GB of free space.
