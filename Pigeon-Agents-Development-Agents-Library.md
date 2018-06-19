@@ -9,7 +9,7 @@ The Pigeon Voice Agent development starts with creating an agent library in Micr
    [[/images/agent-development/Pigeon-Agent-Development-Solution.png]]
 
 3. **Add References:**
-   - Assuming the Pigeon Voice Server was installed in the default location, you should find the Pigeon Voice SDK and Figlut Server Toolkit SDK assemblies in the following installation directory: **C:\Program Files (x86)\Datasmith\Pigeon Voice Server\**. 
+   - Assuming the Pigeon Voice Server was installed in the default location, you should find the Pigeon Voice SDK and Figlut Server Toolkit SDK assemblies in the following installation directory: **C:\Program Files (x86)\Datasmith\Pigeon Voice Server**. 
    [[/images/agent-development/Pigeon-Agent-SDK-Directory.png]]
    - Add references to the following assemblies in your Visual Studio class library project:
      - Pigeon.Voice.SDK.dll
