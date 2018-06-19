@@ -35,6 +35,7 @@ After acquiring all the prerequisites mentioned under [Development System Requir
        [[/images/voice-console/Voice-Console-Task-Package.png]]
      - **Device Profile:** create a Device Profile by entering the WiFi router connection details i.e. SSID, wireless key, encryption type etc.
        - **Voice Console IP Address/Hostname:** set Voice Console's global IP address or hostname that the devices will be connecting to when connecting to Voice Console.
+         [[/images/voice-console/Voice-Console-Edit-Hostname-For-All-Devices.png]]
        - **Load Device Profile:** load the device profile to a Vocollect Voice device using the serial or USB cable. 
          - Wait for the device to reboot and ensure it is connected to the wireless network and Voice Console.
          - Load the Operator and Task Package on the device. This will serve as confirmation that the device has authenticated to the Wireless network and can connect to Voice Console running on your development PC.
