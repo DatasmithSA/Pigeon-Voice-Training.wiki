@@ -30,6 +30,12 @@
   - [Environment Setup](Pigeon-Agents-Development-Environment-Setup)
   - [Agents Library](Pigeon-Agents-Development-Agents-Library)
 * Pigeon Agents Demo:
-  - [Demo Database](Pigeon-Agents-Development-Demo-Database)
+  - [Database](Pigeon-Agents-Development-Demo-Database)
+  - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
+  - [Login Agent](Pigeon-Agents-Development-Demo-Login-Agent)
+  - [Pick List Agent](Pigeon-Agents-Development-Demo-Pick-List-Agent)
+  - [Pick Items Agent](Pigeon-Agents-Development-Demo-Pick-Items-Agent)
+  - [Confirm Pick Agent](Pigeon-Agents-Development-Demo-Confirm-Pick-Agent)
+  - [Log Off Agent](Pigeon-Agents-Development-Demo-Log-Off-Agent)
 * Contact Datasmith:
   - [Contact](Contact)
