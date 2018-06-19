@@ -1,7 +1,9 @@
 In order to get started with developing Pigeon Voice Agents, you will need the following prerequisites:
 
 * **Software Development**: for simply coding the agents, you will need the following components:
-  - Microsoft Visual Studio 2017: [https://www.visualstudio.com/vs/](https://www.visualstudio.com/vs/)
+  - Microsoft Visual Studio that supports the .NET Framework 4.5: 
+    - Visual Studio 2017: [https://www.visualstudio.com/vs/](https://www.visualstudio.com/vs/)
+    - Visual Studio 2012, 2013 or 2015: [https://www.visualstudio.com/vs/older-downloads/](https://www.visualstudio.com/vs/older-downloads/)
   - A Windows PC meeting the minimum system requirements for Microsoft Visual Studio 2017: [https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs](https://docs.microsoft.com/en-us/visualstudio/productinfo/vs2017-system-requirements-vs) i.e. one of the following operating systems: 
     - Windows 10 version 1507 or higher: Home, Professional, Education, and Enterprise (LTSB and S are not supported)
     - Windows Server 2016: Standard and Datacenter
