@@ -20,8 +20,8 @@ After acquiring all the prerequisites mentioned under [Development System Requir
 5. **Visual Studio**: install your preferred version of Microsoft Visual Studio that is compatible with development targeting the .NET Framework 4.5. You maybe required to install the .NET Framework 4.5 prior to installing Visual Studio 2017.
 6. **Voice Console:** will need to be installed either by yourself if you are a certified Vocollect partner, or alternatively by a a Vocollect certified partner.
    - **Voice Console database:** Create an empty database on Microsoft SQL Server that will be used by Voice Console.
-   - **Install:** Run the Voice Console installer, pointing it to its SQL Server database created in the previous step.
-   - **Configuring Voice Console**: 
-     - Import Voice Client or Voice Catalyst that will be installed on the voice devices, which will also be executing the Task or Voice Application.
-     - Create a Device Profile
-     - Create an Operator
+   - **Install Voice Console:** Run the Voice Console installer, pointing it to its SQL Server database created in the previous step.
+   - **Configure Voice Console**: 
+     - **Voice Client/Catalyst:** Import Voice Client or Voice Catalyst that will be installed on the voice devices, which will also be executing the Task or Voice Application.
+     - **Device Profile:** Create a Device Profile
+     - **Operator:** Create an Operator which you will load and use on the voice device.
