@@ -24,5 +24,7 @@
   - [Licensing](Pigeon-Voice-Server-Licensing)
   - [Software Support Plan](Pigeon-Voice-Server-SSP)
   - [Part Numbers](Pigeon-Voice-Server-Part-Numbers)
+* Pigeon Agents Development:
+  - [Environment Setup](Pigeon-Agents-Development-Gettin-Started)
 * Contact Datasmith:
   - [Contact](Contact)
