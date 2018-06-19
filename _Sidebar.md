@@ -33,6 +33,7 @@
     - [ODR Agent](Pigeon-Agents-Development-ODR-Agent)
     - [Web Agent](Pigeon-Agents-Development-Web-Agent)
   - [Running Agents Library](Pigeon-Agents-Development-Running-Agents-Library)
+  - [Debugging Agents Library](Pigeon-Agents-Development-Debugging-Agents-Library)
 * Pigeon Agents Demo:
   - [Database](Pigeon-Agents-Development-Demo-Database)
   - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
