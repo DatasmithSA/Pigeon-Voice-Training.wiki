@@ -28,7 +28,7 @@ side integrators to handle requests from Voice Direct.
     - Server Responses
     - Server Activity
 * **Predefined Server Responses:** enabling predefined responses to be pre-populated into the Pigeon Voice Server's database allowing the server to be run without without having to develop any custom agents, nor requiring requiring a WMS to integrate into. This is useful for voice demo purposes.
-* **Database REST API:** for 3rd party applications to integrate with the Pigeon Voice Server to query logs and populate default server responses and manage any data within the Pigeon Voice database.
+* **REST API:** for 3rd party applications to integrate with the Pigeon Voice Server to query logs and populate default server responses and manage any data within the Pigeon Voice database.
 * **SDK**: the Pigeon Voice SDK allows for easy interaction with the Pigeon Voice Server.
   - Develop custom .NET custom agents in C# or VB.NET
   - Entity context for easy DB access without SQL queries needed
