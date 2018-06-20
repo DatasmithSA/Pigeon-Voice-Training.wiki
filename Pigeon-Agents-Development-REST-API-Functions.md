@@ -6,7 +6,7 @@ Pigeon Voice Server provides a REST API for interacting with the server from a t
   - **Username & Password:** of an authorised Windows user. The username and password is only necessary if the **REST Service User Authentication** setting is enabled on the server, which will enable Windows Authentication on the REST API. If this setting is disabled, the username and password may be omitted i.e. nulls can be passed in.
   - **Timeout:** the web request timeout when calling the Pigeon Voice REST API with the the PVWebClient.
 
-'
+  '
 
 
         private static PVWebClient CreatePigeonVoiceWebClient()
@@ -18,7 +18,7 @@ Pigeon Voice Server provides a REST API for interacting with the server from a t
         }
 
 
-'
+  ' 
 
 Although more features are in the development pipeline, the following functions are currently available through the REST API and and PVWebClient:
 
