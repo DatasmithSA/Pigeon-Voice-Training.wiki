@@ -61,7 +61,7 @@ Although more features are in the development pipeline, the following functions 
 
 '
 
-* **GetAgentData:** calls a Pigeon Web Agent with a set of input parameters and lists the list of records returned by the Agent. In the example below we're calling an example Web Agent described on this [Web Agent](Pigeon-Agents-Development-Web-Agent) page.
+* **GetAgentData:** calls a Pigeon Web Agent with a set of input parameters and lists the list of records returned by the Agent. In the example below we're calling an example Web Agent described on this [page](Pigeon-Agents-Development-Web-Agent).
 
 '
 
