@@ -2,8 +2,8 @@ Pigeon Voice Server provides a REST API for interacting with the server from a t
 
 * **Constructing a PVWebClient**: the web client can be constructed by passing i the following parameters on the constructor:
 
-  - **URL** of the Pigeon Voice REST API.
-  - **Username and password** of an authorised Windows user. The username and password is only necessary if the **REST Service User Authentication** setting is enabled on the server, which will enable Windows Authentication on the REST API. If this setting is disabled, the username and password may be omitted i.e. nulls can be passed in.
+  - **URL:** of the Pigeon Voice REST API.
+  - **Username & Password:** of an authorised Windows user. The username and password is only necessary if the **REST Service User Authentication** setting is enabled on the server, which will enable Windows Authentication on the REST API. If this setting is disabled, the username and password may be omitted i.e. nulls can be passed in.
   - **Timeout:** the web request timeout when calling the Pigeon Voice REST API with the the PVWebClient.
 
 '
