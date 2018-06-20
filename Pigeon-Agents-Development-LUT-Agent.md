@@ -1,4 +1,4 @@
-A **LUT (Look Up Table)** is **synchronous** message over TCP/IP; meaning that once a voice device makes a LUT request to the Pigeon Voice Server, it will block (wait) for a response before the dialog continues to the next voice prompt/state in the Task/Voice Application running on the voice device. 
+A **LUT (Look Up Table)** is a **synchronous** message over TCP/IP; meaning that once a voice device makes a LUT request to the Pigeon Voice Server, it will block (wait) for a response before the dialog continues to the next voice prompt/state in the Task/Voice Application running on the voice device. 
 
 Developing Pigeon LUT Agents allows you to handle LUT message requests from Vocollect Voice devices. A LUT agent will need to be developed for every type of LUT message request from the device e.g. one for a login request, another downloading a pick list etc.
 
@@ -13,7 +13,7 @@ In this example we will create a simple LUT agent that writes out the default re
 5. The Process method provides a single input parameter, an **PVLutResponse** object which encapsulates both the response and request details. The PVLutResponse object contains a property called Request which holds a **PVSocketRequest** object containing all the request details.
 6. In the example below we write the default request properties to the console for display purposes. These properties are common to all request LUT and ODR requests from voice devices.
 7. The custom properties sent by the Task/Voice Application are held within the Request's **InputRecordFieldValues** property which is simply a generic list of strings. They can also be accessed directly via an a zero based index on the Request's indexer property e.g. response.Request[0] will return the input record's first field/column.
-8. Resonses records can be added with the **AddRecord** method on the PVLutResponse object. A record is simply a list of strings which will be returned to the device. Multiple records can be added to the response making up a table of records.
+8. Resonse records can be added with the **AddRecord** method on the PVLutResponse object. A record is simply a list of strings which will be returned to the device. Multiple records can be added to the response making up a table of records.
 
 
 
