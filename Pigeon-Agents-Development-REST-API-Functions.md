@@ -60,3 +60,31 @@ Although more features are in the development pipeline, the following functions 
         }
 
 '
+
+* **GetAgentData:** calls a Pigeon Web Agent with a set of input parameters and lists the list of records returned by the Agent. In the example below we're calling an example Web Agent described on this [Web Agent](Pigeon-Agents-Development-Web-Agent) page.
+
+'
+
+        private static void GetAgentData()
+        {
+            string commandName = "WebCountAgent"; //Send the quantity picked to the Pigeon Server.
+            DateTime clientDateTime = DateTime.Now;
+            string deviceId = string.Format("{0}.{1}", Environment.UserDomainName, Environment.MachineName);
+            string operatorId = Environment.UserName;
+            string inputFieldsCsv = "5 4 X 3 2,39";  //Location = 54 x 3 2 and Quantity = 39
+            PVWebResponse response = (new PVWebClient(
+                "http://127.0.0.1:80/PigeonVoice", 
+                Environment.UserName, 
+                "27830529", 
+                30000)).GetAgentData(
+                commandName,
+                clientDateTime,
+                deviceId,
+                operatorId,
+                inputFieldsCsv);
+
+            Console.WriteLine("Response received from the Pigeon Voice Server WebCountAgent");
+            response.Records.ForEach(record => Console.WriteLine(record.ToString()));
+        }
+
+'
