@@ -13,6 +13,6 @@ Once you have completed the development of your customer Pigeon Voice Agents con
      - **Manually:** build Class Library project in Visual Studio and copy assembly (e.g. **Pigeon.Voice.DemoAgentLibrary**). to the above Pigeon Voice Server execution folder.
      - **Build Output Settings:** you can modify the Class Library project's Build Output settings to automatically build the DLL to the Pigeon Voice Server's execution directory:
        - Right click the project in Visual Studio, and click **Properties**.
-       - On the Build tab, change the output path to the above mentioned Pigeon Voice Server's execution directory.
+       - On the **Build** tab, change the output path to the above mentioned Pigeon Voice Server's execution directory.
        [[/images/agent-development/Pigeon-Agent-VS-Build-Settings.png]]
 3. **Run Pigeon Voice Server:** follow the instructions on the [Running the Server](Pigeon-Voice-Server-Running-the-Server) page to start/restart the server as either a Windows Service or Console application. When the server starts up it will look for and load the custom agents library. Check the Pigeon Voice Server logs to see if there were any errors in loading the agent library/assembly.
