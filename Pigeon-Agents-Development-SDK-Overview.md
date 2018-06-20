@@ -11,5 +11,8 @@ The classes available in the SDK are fall under the following categories:
 
 * **Web:**
 
+  [[/images/sdk/Pigeon Server SDK Class Diagram - Web.png]]
 
 * **Utilities**:
+
+  [[/images/sdk/Pigeon Server SDK Class Diagram - Utilities.png]]
