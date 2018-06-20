@@ -10,7 +10,7 @@ Once you have completed the development of your customer Pigeon Voice Agents con
    [[/images/manager/Pigeon-Voice-Manager-Agent-Settings.png]]
 2. **Deploy Agents Library:** 
    - We will need to copy the agent library to Pigeon Voice Server's execution (installation) directory, which by default will be: **C:\Program Files (x86)\Datasmith\Pigeon Voice Server**. You could do this in one of two ways:
-     - **Manually:** build Class Library project in Visual Studio and copy assembly (e.g. **Pigeon.Voice.DemoAgentLibrary**). to the above Pigeon Voice Server execution folder.
+     - **Manually:** build the Class Library project in Visual Studio and copy the assembly (e.g. **Pigeon.Voice.DemoAgentLibrary**) to the above Pigeon Voice Server execution folder.
      - **Build Output Settings:** you can modify the Class Library project's Build Output settings to automatically build the DLL to the Pigeon Voice Server's execution directory:
        - Right click the project in Visual Studio, and click **Properties**.
        - On the **Build** tab, change the output path to the above mentioned Pigeon Voice Server's execution directory.
