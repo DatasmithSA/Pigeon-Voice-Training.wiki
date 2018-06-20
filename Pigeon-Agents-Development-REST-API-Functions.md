@@ -1,6 +1,6 @@
 Pigeon Voice Server provides a REST API for interacting with the server from a third party application. The **PVWebClient** is a web client utility class provided in the Pigeon Voice SDK allowing easy consumption of the REST API from a .NET application. 
 
-In order to use the PVWebClient in your application, you will need to reference the Pigeon.Voice.SDK.dll which can be found in the Pigeon Voice Server's installation directory: **C:\Program Files (x86)\Datasmith\Pigeon Voice Server**
+In order to use the PVWebClient in your application, you will need to reference the **Pigeon.Voice.SDK.dll** which can be found in the Pigeon Voice Server's installation directory: **C:\Program Files (x86)\Datasmith\Pigeon Voice Server**
 
 * **Constructing a PVWebClient**: the web client can be constructed by passing i the following parameters on the constructor:
 
