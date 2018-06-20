@@ -1,4 +1,4 @@
-A **Web request** is **synchronous** message over HTTP; meaning that once a voice device makes a Web request to the Pigeon Voice Server, it will block (wait) for a response before the dialog continues to the next voice prompt/state in the Task/Voice Application running on the voice device.
+A **Web request** is a **synchronous** message over HTTP; meaning that once a voice device makes a Web request to the Pigeon Voice Server, it will block (wait) for a response before the dialog continues to the next voice prompt/state in the Task/Voice Application running on the voice device.
 
 Developing Pigeon Web Agents allows you to handle Web message requests from Vocollect Voice devices. A Web agent will need to be developed for every type of Web message request from the device e.g. one for a login request, another downloading a pick list etc.
 
