@@ -4,4 +4,4 @@ The Log Viewer allows you to select a date range and then "Search" (load) all th
 
 [[/images/manager/PigeonVoiceServer-Manager-Log.png]]
 
-**N.B. The Log Viewer will only show entries logged in the PigeonVoice database. Entries into this database will only be logged if the "LogToDatabase" setting is enabled.**
+**N.B. The Log Viewer will only show entries logged in the PigeonVoice database. Entries into this database will only be logged if the "Log To Database" setting is enabled.**
