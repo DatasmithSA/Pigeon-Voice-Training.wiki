@@ -1,4 +1,6 @@
-A LUT (Look Up Table) is synchronous message over TCP/IP; meaning that once a voice devices makes a LUT request to the Pigeon Voice Server, it will block (wait) for a response before the dialog continues to the next voice prompt/state in the Task/Voice Application running on the voice device. Developing Pigeon LUT Agents allows you to handle LUT message requests from Vocollect Voice devices. A LUT agent will need to be developed for every type of LUT message request from the device e.g. one for a login request, another downloading a pick list etc.
+A LUT (Look Up Table) is synchronous message over TCP/IP; meaning that once a voice devices makes a LUT request to the Pigeon Voice Server, it will block (wait) for a response before the dialog continues to the next voice prompt/state in the Task/Voice Application running on the voice device. 
+
+Developing Pigeon LUT Agents allows you to handle LUT message requests from Vocollect Voice devices. A LUT agent will need to be developed for every type of LUT message request from the device e.g. one for a login request, another downloading a pick list etc.
 
 In this example we will create a simple LUT agent that writes out the default request details to the console, as well as the input parameters passed in from the Task/Voice Application. Lastly it will respond to the device with an an output record.
 
