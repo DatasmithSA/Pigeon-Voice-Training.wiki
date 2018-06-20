@@ -19,7 +19,7 @@ In order to debug your custom Pigeon agents from Visual Studio follow these step
        - On the **Debug:** change the **Start Action** option to **Start external program**.
        - **Browse** to the Pigeon Voice Server's executable, which will be located in the Pigeon Voice Server's executing/installation directory: **C:\Program Files (x86)\Datasmith\Pigeon Voice Server\Pigeon.Voice.Service.exe**
          [[/images/agent-development/Pigeon-Agent-VS-Debug-Settings.png]]
-       - **Stop Pigeon Voice Server:** ensure that you stop the Pigeon Voice Server if it is already running i.e. you cannot have to instances of the server running concurrently.
+       - **Stop Pigeon Voice Server:** ensure that you stop the Pigeon Voice Server if it is already running i.e. you cannot have more than one instance of the server running concurrently.
        - **Debug:** debugging the project will startup the Pigeon Voice Server which will load the agents library and the Visual Studio debugger will be attached to the server's process.
          - Right click the project and click **Debug** then **Start new instance**.
          - The Pigeon Voice Server will startup and the Visual Studio debugger will be attached to the process allowing you to set breakpoints which will be hit when a voice device makes a request to a specific agent.
