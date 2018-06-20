@@ -35,6 +35,8 @@
   - [Running Agents](Pigeon-Agents-Development-Running-Agents)
   - [Debugging Agents](Pigeon-Agents-Development-Debugging-Agents)
 * Pigeon Agents Demo:
+  - [Dialog Flowchart](Pigeon-Agents-Development-Dialog-Flowchart)
+  - (Agents Summary)[Pigeon-Agents-Development-Agents-Summary)
   - [Database](Pigeon-Agents-Development-Demo-Database)
   - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
   - Demo Agents: 
