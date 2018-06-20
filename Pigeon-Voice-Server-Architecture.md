@@ -19,6 +19,6 @@ The diagram below depicts the architecture of a typical Pigeon Voice Server impl
       - Input Records List
       - etc.
     - **WMS Query:** the agent will perform custom queries to gather the related business data out of the WMS. It is left up to the developer of the agents to determine how they query into the WMS e.g. SQL queries, calling of stored procedures etc. This allows for the flexibility to allow integration into any backend system.
-    - **Response**": if the device requires a response, such as to a LUT request, the agent will populate the response with output records.
+    - **Response:** if the device requires a response, such as to a LUT request, the agent will populate the response with output records.
   -  **Response Handling:** the Pigeon Voice Server will respond back to the Voice device with the response provided by the agent.
   - **Logging:** the Pigeon Voice Server will log all device requests and server responses to its own SQL Server database.
