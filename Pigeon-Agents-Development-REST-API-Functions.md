@@ -9,7 +9,7 @@ Pigeon Voice Server provides a REST API for interacting with the server from a t
 '
 
 
-        private static PVWebClient CreatePigeonVoiceVWebClient()
+        private static PVWebClient CreatePigeonVoiceWebClient()
         {
             return new PVWebClient(
                 "http://127.0.0.1:80/PigeonVoice", 
