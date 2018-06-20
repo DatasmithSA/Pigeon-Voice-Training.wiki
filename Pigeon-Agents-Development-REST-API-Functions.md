@@ -24,7 +24,7 @@ Although more features are in the development pipeline, the following functions 
 
 * **ConnectionTest**: performing a connection test to ensure the Pigeon Voice Server is online and accessible. The function returns back the logged in user.
 
-'
+  '
 
         private static void ConnectionTest()
         {
@@ -36,11 +36,11 @@ Although more features are in the development pipeline, the following functions 
             Console.WriteLine("Logged in user: {0}", userName);
         }
 
-'
+  '
 
 * **GetConnectedDevices**: returns a list of **DeviceInfo** objects representing devices that are currently connected to the Pigeon Voice Server. Each device DeviceInfo object provides, the OperatorId that is currently logged in on the device, the device ID (serial number), the last message that was received from the device, the date/time on the device as well as the server date/time of the last message request.
 
-'
+  '
 
        private static void GetConnectedDevices()
         {
@@ -59,11 +59,11 @@ Although more features are in the development pipeline, the following functions 
             });
         }
 
-'
+  '
 
 * **GetAgentData:** calls a Pigeon Web Agent with a set of input parameters and lists the list of records returned by the Agent. In the example below we're calling an example Web Agent described on this [page](Pigeon-Agents-Development-Web-Agent).
 
-'
+  '
 
         private static void GetAgentData()
         {
@@ -87,4 +87,4 @@ Although more features are in the development pipeline, the following functions 
             response.Records.ForEach(record => Console.WriteLine(record.ToString()));
         }
 
-'
+  '
