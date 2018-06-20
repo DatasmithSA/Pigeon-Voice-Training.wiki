@@ -9,11 +9,11 @@ In this example we will create a simple ODR agent that writes out the default re
    - **using Pigeon.Voice.SDK.AgentBase.TCP_IP;**
    - **using Pigeon.Voice.SDK.Sockets.ODR;**
 3. Inherit from the **PVOdrAgentBase** abstract class located in the Pigeon Voice SDK. This marks your agent class as being an ODR Agent.
-4. Override the abstract **Process** method of the PVLutAgentBase class. It is within this method that your own business logic will be coded for the agent e.g. updating the WMS database or performing a calculation etc.
+4. Override the abstract **Process** method of the PVOdrAgentBase class. It is within this method that your own business logic will be coded for the agent e.g. updating the WMS database or performing a calculation etc.
 5. The Process method provides a single input parameter, an **PVOdrResponse** object which encapsulates both the response and request details. The PVOdrResponse object contains a property called Request which holds a **PVSocketRequest** object containing all the request details.
 6. In the example below we write the default request properties to the console for display purposes. These properties are common to all request LUT and ODR requests from voice devices.
 7. The custom properties sent by the Task/Voice Application are held within the Request's **InputRecordFieldValues** property which is simply a generic list of strings. They can also be accessed directly via an a zero based index on the Request's indexer property e.g. response.Request[0] will return the input record's first field/column.
-8. The Pigeon Voice Server will automatically populate an ODR acknowledgment on the response. The acknowledgment will inform Voice Client/Voice Catalyst on the device that the ODR has been processed and can be safely removed off the device's ODR queue. Therefore LUT Agents do not require you to add an output record on the response.
+8. The Pigeon Voice Server will automatically populate an ODR acknowledgment on the response. The acknowledgment will inform Voice Client/Voice Catalyst on the device that the ODR has been processed and can be safely removed off the device's ODR queue. Therefore ODR Agents do not require you to add an output record on the response.
 
 
 
