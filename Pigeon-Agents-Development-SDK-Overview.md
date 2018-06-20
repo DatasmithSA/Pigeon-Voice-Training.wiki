@@ -5,14 +5,14 @@ The **Pigeon.Voice.SDK.dll** contains all the classes required for you to intera
 
 The classes available in the SDK are fall under the following categories:
 
-* **Sockets:**
+* **Sockets:** all the classes relevant to the handling of LUT and ODR message requests over TCP/IP between the voice devices and the Pigeon Voice Server.
 
   [[/images/sdk/Pigeon Server SDK Class Diagram - Sockets.png]]
 
-* **Web:**
+* **Web:** all the classes relevant to the handling of Web requests over HTTP between the voices devices and the Pigeon Voice Server.
 
   [[/images/sdk/Pigeon Server SDK Class Diagram - Web.png]]
 
-* **Utilities**:
+* **Utilities**: miscellaneous classes providing to speed up agent development e.g. providing data access to the Pigeon Voice Server's database, sending emails etc.
 
   [[/images/sdk/Pigeon Server SDK Class Diagram - Utilities.png]]
