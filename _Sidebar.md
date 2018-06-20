@@ -22,6 +22,7 @@
     - [UI Settings](Pigeon-Voice-Server-UI-Settings)
   - [Running the Server](Pigeon-Voice-Server-Running-the-Server)
   - [Log Viewer](Pigeon-Voice-Server-Log-Viewer)
+  - [View Connected Devices](Pigeon-Voice-Server-View-Connected-Devices)
   - [Licensing](Pigeon-Voice-Server-Licensing)
   - [Software Support Plan](Pigeon-Voice-Server-SSP)
   - [Part Numbers](Pigeon-Voice-Server-Part-Numbers)
