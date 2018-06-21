@@ -6,7 +6,7 @@
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
   - [Device to Server Communication](Vocollect-Device-to-Server-Communication)
 * Pigeon Voice Server:
-  - [Software Architecture](Pigeon-Voice-Server-Software-Architecture)
+  - [Detailed Architecture](Pigeon-Voice-Server-Detailed-Architecture)
   - [Features](Pigeon-Voice-Server-Features)
   - [Upcoming Features](Pigeon-Voice-Server-Upcoming-Features)
   - [System Requirements](Pigeon-Voice-Server-System-Requirements)
