@@ -42,7 +42,7 @@
   - REST API:
     - [REST API Functions](Pigeon-Agents-Development-REST-API-Functions)
 * Pigeon Agents Demo:
-  - [Dialog Flowchart](Pigeon-Agents-Development-Dialog-Flowchart)
+  - [Voice Application Dialog](Pigeon-Agents-Development-Demo-Dialog-Flowchart)
   - [Agents Summary](Pigeon-Agents-Development-Demo-Agents-Summary)
   - [Database](Pigeon-Agents-Development-Demo-Database)
   - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
