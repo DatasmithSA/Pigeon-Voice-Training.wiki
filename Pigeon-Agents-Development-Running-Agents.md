@@ -8,3 +8,11 @@ Once you have completed the development of your customer Pigeon Voice Agents con
    - **Editing Settings:** in order to updated (edit) these setting, select the setting in the grid and click the pencil icon to update the setting. Change the setting value and click the OK button.
    - **Saving Settings:** once all the settings have been updated, click the save icon to apply the changes. N.B. changes will only be read and applied by the Pigeon Voice Server after it has been restarted.
    [[/images/manager/Pigeon-Voice-Manager-Agent-Settings.png]]
+2. **Deploy Agents Library:** 
+   - We will need to copy the agent library to Pigeon Voice Server's execution (installation) directory, which by default will be: **C:\Program Files (x86)\Datasmith\Pigeon Voice Server**. You could do this in one of two ways:
+     - **Manually:** build the Class Library project in Visual Studio and copy the assembly (e.g. **Pigeon.Voice.DemoAgentLibrary**) to the above Pigeon Voice Server execution folder.
+     - **Build Output Settings:** you can modify the Class Library project's Build Output settings to automatically build the DLL to the Pigeon Voice Server's execution directory:
+       - Right click the project in Visual Studio, and click **Properties**.
+       - On the **Build** tab, change the output path to the above mentioned Pigeon Voice Server's execution directory.
+       [[/images/agent-development/Pigeon-Agent-VS-Build-Settings.png]]
+3. **Run the Pigeon Voice Server:** follow the instructions on the [Running the Server](Pigeon-Voice-Server-Running-the-Server) page to start/restart the server as either a Windows Service or Console application. When the server starts up it will look for and load the custom agents library. Check the Pigeon Voice Server logs to see if there were any errors in loading the agent library/assembly.

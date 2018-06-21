@@ -6,7 +6,7 @@
   - [Vocollect Voice Technology Overview](Vocollect-Voice-Technology-Overview)
   - [Device to Server Communication](Vocollect-Device-to-Server-Communication)
 * Pigeon Voice Server:
-  - [Architecture](Pigeon-Voice-Server-Architecture)
+  - [Detailed Architecture](Pigeon-Voice-Server-Detailed-Architecture)
   - [Features](Pigeon-Voice-Server-Features)
   - [Upcoming Features](Pigeon-Voice-Server-Upcoming-Features)
   - [System Requirements](Pigeon-Voice-Server-System-Requirements)
@@ -43,7 +43,7 @@
     - [REST API Functions](Pigeon-Agents-Development-REST-API-Functions)
 * Pigeon Agents Demo:
   - [Dialog Flowchart](Pigeon-Agents-Development-Dialog-Flowchart)
-  - [Agents Summary](Pigeon-Agents-Development-Agents-Summary)
+  - [Agents Summary](Pigeon-Agents-Development-Demo-Agents-Summary)
   - [Database](Pigeon-Agents-Development-Demo-Database)
   - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
   - Demo Agents: 
