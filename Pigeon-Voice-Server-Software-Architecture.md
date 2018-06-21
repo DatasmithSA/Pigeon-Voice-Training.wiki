@@ -1,4 +1,4 @@
-The diagram below depicts the architecture of a typical Pigeon Voice Server implementation:
+The diagram below depicts the software architecture of a typical Pigeon Voice Server implementation:
 
 
 [[/images/Pigen-Voice-Architecture.png]]
