@@ -48,10 +48,11 @@
     - [Get Picking Data](Pigeon-Agents-Development-Demo-Dialog-Get-Picking-Data)
     - [Picking](Pigeon-Agents-Development-Demo-Dialog-Picking)
     - [Log Off](Pigeon-Agents-Development-Demo-Log-Off)
-  - [Agents Summary](Pigeon-Agents-Development-Demo-Agents-Summary)
-  - [Database](Pigeon-Agents-Development-Demo-Database)
-  - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
-  - Demo Agents: 
+  - Demo Database
+    - [Database](Pigeon-Agents-Development-Demo-Database)
+    - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
+  - Demo Agents:
+    - [Agents Summary](Pigeon-Agents-Development-Demo-Agents-Summary)
     - [Login Agent](Pigeon-Agents-Development-Demo-Login-Agent)
     - [Pick List Agent](Pigeon-Agents-Development-Demo-Pick-List-Agent)
     - [Pick Items Agent](Pigeon-Agents-Development-Demo-Pick-Items-Agent)
