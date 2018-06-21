@@ -42,9 +42,9 @@
   - REST API:
     - [REST API Functions](Pigeon-Agents-Development-REST-API-Functions)
 * Pigeon Agents Demo:
-  - Voice Application Dialog
+  - Demo Voice Application Dialog
     - [Global Process](Pigeon-Agents-Development-Demo-Dialog-Global)
-    - [Login](Pigeon Agents-Development-Demo-Dialog-Login)
+    - [Login](Pigeon-Agents-Development-Demo-Dialog-Login)
     - [Get Picking Data](Pigeon-Agents-Development-Demo-Dialog-Get-Picking-Data)
     - [Picking](Pigeon-Agents-Development-Demo-Dialog-Picking)
     - [Log Off](Pigeon-Agents-Development-Demo-Log-Off)
