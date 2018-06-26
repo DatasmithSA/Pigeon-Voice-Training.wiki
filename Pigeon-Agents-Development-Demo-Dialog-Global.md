@@ -6,7 +6,7 @@ The diagram below depicts the global process flow of the demo Voice Application:
 
 [[/images/demo/Pigeon-Voice-Demo-Global-Process.png]]
 
-Each yellow node in the flow chart is a sub-process:
+**Yellow** nodes in the flow chart indicate sub-processes.
 
 * **Sign On:** operator signs on to the system by selecting an operator and speaking their password, which is then validated against the server.
 * **Get Assignment:** a pick list and the pick items for the list are downloaded from the server.
