@@ -3,8 +3,11 @@ The Voice Application starts off with the login process in order to authenticate
 [[/images/demo/Pigeon-Voice-Demo-Login.png]]
 
 **Yellow** nodes in the flow chart indicate sub-processes.
+
 **Blue** nodes indicate prompts that the device speaks out to operator.
+
 **Red** links between nodes indicates an operator's response.
+
 **Transparent** nodes indicate background software logic that happens without interaction from the user.
 
 * **Turn Device on:** the operator turns the device on if it is currently off.
