@@ -5,3 +5,10 @@ In order to grasp a good understand of the purpose of the demo Pigeon Voice Agen
 The diagram below depicts the global process flow of the demo Voice Application:
 
 [[/images/demo/Pigeon-Voice-Demo-Global-Process.png]]
+
+Each yellow node in the flow chart is a sub-process:
+
+* **Sign On:** operator signs on to the system by selecting an operator and speaking their password, which is then validated against the server.
+* **Get Assignment:** a pick list and the pick items for the list are downloaded from the server.
+* **Picking:** this is the main dialog of the Voice Application where the operator is prompted to go to specific locations and pick a certain quantity. Once an item has been picked and a quantity captured a pick confirmation is sent to back to the server.
+* **End of assignment:** once all items on the pick list have been picked, the operator will have the option of starting a new pick list i.e. assignment.
