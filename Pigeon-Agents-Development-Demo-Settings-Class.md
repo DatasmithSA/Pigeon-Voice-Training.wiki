@@ -1,4 +1,4 @@
-We will need to provide some settings in order to configure the demo Pigeon Voice Agents. Using the Figlut Server Toolkit, we will create a settings class that will be serialised and deserialised to an XML settings file.
+After [creating an agents library](Pigeon-Agents-Development-Agents-Library), we will need to provide some settings in order to configure the demo Pigeon Voice Agents. Using the Figlut Server Toolkit, we will create a settings class that will be serialised and deserialised to an XML settings file.
 
 1. Add a new class in the agents library project and call it **AgentsSettings**.
 2. Add a reference to the Figlut.Server.Toolkit.dll to your agents library project.
