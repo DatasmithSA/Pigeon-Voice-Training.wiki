@@ -7,7 +7,10 @@ We will need to provide some settings in order to configure the demo Pigeon Voic
 5. We will only need two settings to supply the connection string to the demo SQL Server database and command timeout. Here is the complete code of this class:
 
 
-   `
+`
+
+
+
 
 
     public class AgentsSettings : Settings
@@ -15,4 +18,6 @@ We will need to provide some settings in order to configure the demo Pigeon Voic
 
     }
 
-   `
+
+
+`
