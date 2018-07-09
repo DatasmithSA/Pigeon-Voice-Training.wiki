@@ -1,10 +1,5 @@
 After [creating a Pigeon Voice Agents library](Pigeon-Agents-Development-Agents-Library), following the initial steps in create a LUT agent, by adding a class, inheriting the class from the PVLutAgentBase and overriding the base class' Process method.
 
-1. **Get input parameters:** The LutLoginAgent essentially reads the input parameter which in this case is only the password. This is done in the GetInputParameters method, by reading the input parameters from the PVSocketRequest (a property of the PVLutResponse parameter on the agent's process method. The OperatorId property is provided in every request to an agent, hence the Voice Application does not explicitly send it as an input parameter. Instead it is retrieved from the Request.
-2. **Query database:** an AgentsDBContext is created and Login method is called to passing in the operator ID and password. 
-3. If the operator id/password is incorrect the AgentsDBContext's Login will thrown an exception, in which case Process method will catch it and add an output record with a result code of 1 and the result message being the exception's message. The device will interpret any result code other than 0 as an error and speak the result message to the operator.
-4. If the login method executes successfully, we then add an output record with a result code of 0 and an empty result message, which will indicate to device a successful login attempt.
-
 Add the following code to create the Login agent:
 
 `
@@ -58,3 +53,8 @@ Add the following code to create the Login agent:
 
 
 `
+
+1. **Get input parameters:** The LutLoginAgent essentially reads the input parameter which in this case is only the password. This is done in the GetInputParameters method, by reading the input parameters from the PVSocketRequest (a property of the PVLutResponse parameter on the agent's process method. The OperatorId property is provided in every request to an agent, hence the Voice Application does not explicitly send it as an input parameter. Instead it is retrieved from the Request.
+2. **Query database:** an AgentsDBContext is created and Login method is called to passing in the operator ID and password. 
+3. If the operator id/password is incorrect the AgentsDBContext's Login will thrown an exception, in which case Process method will catch it and add an output record with a result code of 1 and the result message being the exception's message. The device will interpret any result code other than 0 as an error and speak the result message to the operator.
+4. If the login method executes successfully, we then add an output record with a result code of 0 and an empty result message, which will indicate to device a successful login attempt.
