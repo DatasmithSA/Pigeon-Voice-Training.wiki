@@ -56,22 +56,10 @@ We will need to provide some settings in order to configure the demo Pigeon Voic
 `
 
 
-6. The Settings class has the Save() base method to save the the class to file, which essentially serialises the class to an XML settings file in the executing directory. To generate the settings you can instantiate a new AgentsClass in code, populate its properties and then call the Save() method. Alternatively you can simply create the settings file by adding an XML file named to your project and copy and paste the following XML code inside of it. **N.B. the name of the settings file must be the same name as your settings class with the XML file extension added to the end i.e. AgentsSettings.xml. Update your settings in the file as required to provide the connection string to the SQL Server database
-
-
-`
-
-
-
+6. The Settings class has the Save() base method to save the the class to file, which essentially serialises the class to an XML settings file in the executing directory. To generate the settings you can instantiate a new AgentsClass in code, populate its properties and then call the Save() method. Alternatively you can simply create the settings file by adding an XML file named to your project and copy and paste the following XML code inside of it. **N.B. the name of the settings file must be the same name as your settings class with the XML file extension added to the end i.e. AgentsSettings.xml. Update your settings in the file as required to provide the connection string to the SQL Server database.
 
 <?xml version="1.0" encoding="utf-8" ?>
 <AgentsSettings>
   <DatabaseConnectionString>Data Source=PAULKOLOZSV38D1\MSSQLEXPRESS2012;Initial Catalog=PigeonVoiceDemo;Persist Security Info=True;User ID=sa;Password=myPassword</DatabaseConnectionString>
   <DatabaseCommandTimeout>30000</DatabaseCommandTimeout>
 </AgentsSettings>
-
-
-
-
-
-`
