@@ -4,5 +4,21 @@ The Pigeon Voice Agents will be required to query data out of the demo database 
 
    [[/images/demo/Pigeon-Voice-LINQ-TO-SQL-Context.png]]
 2. Add a reference to the Figlut.Server.Toolkit.dll in your agents library project.
-3. Add a new class to your project.
+3. Add a new class to your project, call it **AgentsDBContext**.
 4. In your class file, add the following using clause: **using Figlut.Server.Toolkit.Data.DB.LINQ;**
+5. Inherit your your AgentsDBContext class from the **EntityContext** that is part of the Figlut Server Toolkit.
+6. Create the default constructor for your class, which calls the EntityContext's base constructor. This constructor is used with every context that inherits the Figlut EntityContext:
+   `
+
+        public AgentsDBContext(
+            DataContext db,
+            LinqFunnelSettings settings,
+            bool handleExceptions,
+            Type userLinqToSqlType,
+            Type serverActionLinqToSqlType,
+            Type serverErrorLinqToSqlType) :
+            base(db, settings, handleExceptions, userLinqToSqlType, serverActionLinqToSqlType, serverErrorLinqToSqlType)
+        {
+        }
+
+   `
