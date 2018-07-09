@@ -1,4 +1,6 @@
-In order to demonstrate the process of developing Pigeon Agents, we will create a demo database containing picking data which will act as the database of a WMS. The diagram below depicts the database schema for this database.
+In order to demonstrate the process of developing Pigeon Agents, we will create a demo database containing picking data which will act as the database of a WMS. There is a backup of this demo database available in the source code of this repository, if you prefer to restore it instead of manually creating the database. The backup was created for SQL Server 2012 Express. [Contact](Contact) Datasmith if you have any issues with restoring this database and would like a different backup or script that is compatible with your version of SQL Server.
+
+The diagram below depicts the database schema for this database.
 
 [[/images/demo/Pigeon-Voice-Demo-Database-Schema.png]]
 
