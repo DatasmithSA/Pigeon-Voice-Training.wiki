@@ -7,16 +7,6 @@ We will need to provide some settings in order to configure the demo Pigeon Voic
 5. We will only need two settings to supply the connection string to the demo SQL Server database and command timeout. Here is the complete code of this class:
    `
 
-    #region Using Directives
-
-    using System;
-    using System.Collections.Generic;
-    using System.Linq;
-    using System.Text;
-    using System.Threading.Tasks;
-    using Figlut.Server.Toolkit.Utilities.SettingsFile;
-
-    #endregion //Using Directives
 
     public class AgentsSettings : Settings
     {
