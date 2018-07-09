@@ -8,6 +8,9 @@ We will need to provide some settings in order to configure the demo Pigeon Voic
    `
 
 
+
+
+
     public class AgentsSettings : Settings
     {
         #region Properties
