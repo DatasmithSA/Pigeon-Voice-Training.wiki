@@ -50,6 +50,7 @@
     - [Log Off](Pigeon-Agents-Development-Demo-Log-Off)
   - Demo Database
     - [Database](Pigeon-Agents-Development-Demo-Database)
+    - [Settings](Pigeon-Agents-Development-Demo-Settings)
     - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
   - Demo Agents:
     - [Agents Summary](Pigeon-Agents-Development-Demo-Agents-Summary)
