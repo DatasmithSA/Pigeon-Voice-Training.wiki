@@ -50,6 +50,7 @@
     - [Log Off](Pigeon-Agents-Development-Demo-Log-Off)
   - Utility Classes
     - [Settings Class](Pigeon-Agents-Development-Demo-Settings-Class)
+    - [Agents Globals Class](Pigeon-Agents-Development-Demo-Agents-Globals-Class)
   - Demo Database
     - [Database](Pigeon-Agents-Development-Demo-Database)
     - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
