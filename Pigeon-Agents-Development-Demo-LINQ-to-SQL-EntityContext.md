@@ -22,3 +22,21 @@ The Pigeon Voice Agents will be required to query data out of the demo database 
         }
 
    `
+6. Create a factory method that allows you to easily create an instance of the AgentsDBContext.
+
+   `
+
+        public static AgentsDBContext Create()
+        {
+            return new AgentsDBContext(
+                new PigeonVoiceDemoDataContext(),
+                new LinqFunnelSettings(
+                    AgentsGlobals.Instance.Settings.DatabaseConnectionString,
+                    AgentsGlobals.Instance.Settings.DatabaseCommandTimeout),
+                false,
+                null,
+                null,
+                null);
+        }
+
+   `
