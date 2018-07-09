@@ -40,10 +40,22 @@ The Pigeon Voice Agents will be required to query data out of the demo database 
         }
 
    `
-7. Several methods will be needed to query and update users, pick lists and pick items. Below is the complete code  for the AgentsDBContext. 
+7. Several methods will be needed to query and update users, pick lists and pick items. The LINQ SQL query methods pretty self explanatory. Below is the complete code  for the AgentsDBContext. 
 
 `
+    #region Using Directives
 
+    using System;
+    using System.Collections.Generic;
+    using System.Linq;
+    using System.Text;
+    using System.Threading.Tasks;
+    using Figlut.Server.Toolkit.Data.DB.LINQ;
+    using System.Data.Linq;
+    using Pigeon.Voice.Demo.Agents.Data.ORM;
+    using Pigeon.Voice.Demo.Agents.Configuration;
+
+    #endregion //Using Directives
 
     public partial class AgentsDBContext : EntityContext
     {
