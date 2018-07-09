@@ -48,8 +48,8 @@
     - [Get Picking Data](Pigeon-Agents-Development-Demo-Dialog-Get-Picking-Data)
     - [Picking](Pigeon-Agents-Development-Demo-Dialog-Picking)
     - [Log Off](Pigeon-Agents-Development-Demo-Log-Off)
-  - Agents Library Utility Classes
-    - [Settings](Pigeon-Agents-Development-Demo-Settings)
+  - Utility Classes
+    - [Settings Class](Pigeon-Agents-Development-Demo-Settings-Class)
   - Demo Database
     - [Database](Pigeon-Agents-Development-Demo-Database)
     - [LINQ to SQL Entity Context](Pigeon-Agents-Development-Demo-LINQ-to-SQL-EntityContext)
