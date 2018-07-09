@@ -12,6 +12,11 @@ We will need to provide some settings in order to configure the demo Pigeon Voic
 
 
 
+    #region Using Directives
+
+    using Figlut.Server.Toolkit.Utilities.SettingsFile;
+
+    #endregion //Using Directives
 
     public class AgentsSettings : Settings
     {
