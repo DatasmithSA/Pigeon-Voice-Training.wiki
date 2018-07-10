@@ -108,3 +108,5 @@ PickItems.OrderBy (pi => pi.Location).Dump();
 
 4. In the "Language" drop down menu in LINQPad, select the "C# Statements" option.
 5. In the "Connection" drop down menu in LINQPad, select your PigeonVoiceDemo database.
+6. Run the script. After executing the script the bottom lines of the script dump (query) the contents of the tables and display them.
+   [[/images/demo/Pigeon-Voice-Demo-LINQPad-Dummy-Data.png]]
