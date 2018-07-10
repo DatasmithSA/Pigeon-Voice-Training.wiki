@@ -2,7 +2,7 @@ After [creating a Pigeon Voice Agents library](Pigeon-Agents-Development-Agents-
 
 N.B. keep in mind that a LUT message from the Voice Application on the device is **synchronous** i.e. the device blocks and waits for a response from the server before continuing with the dialog. Therefore every LUT agent is required to provide/add at least one output record to the response.
 
-Add the following code to create the Pick List agent:
+Add the following code to create the Log Off agent:
 
 ```C#
 
