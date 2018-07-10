@@ -7,8 +7,7 @@ After [creating an agents library](Pigeon-Agents-Development-Agents-Library), an
 3. Add a using clause to the top of the new the AgentsGlobals class file: **using Figlut.Server.Toolkit.Utilities;**
 4. Below is the code for the complete AgentsGlobals class. The important property to notice is the **Settings** property. When called the first time by an agent, it will use the Figlut **GOC.Instance.GetSettings<AgentsSettings>(true, true)** method to read the AgentsSettings.xml file and load it into an AgentsSettings object, accessible via the Settings property of this AgentsGlobals singleton instance. For example an agent could access the connection string settings by calling: **AgentsGlobals.Instance.Settings.DatabaseConnectionString**. Once the settings file has been loaded the Settings property will simply return the AgentsSettings object every time without reading (deserialising) the file again.
 
-
-`
+```C#
 
     #region Using Directives
 
@@ -72,4 +71,4 @@ After [creating an agents library](Pigeon-Agents-Development-Agents-Library), an
         #endregion //Properties
     }
 
-`
+```
