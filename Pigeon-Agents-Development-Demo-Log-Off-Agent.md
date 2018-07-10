@@ -44,4 +44,4 @@ Add the following code to create the Pick List agent:
 2. **Query database:** an AgentsDBContext is created and the LogOff method is called by passing in the operator ID from the request.
    - If there is an error, such as no the user with the given operator ID (user name) being available the LogOff method will throw an exception, the Process method will catch it and add an output record with a result code of 1 and the result message being the exception's message. The device will interpret any result code other than 0 as an error and speak the result message to the operator.
    - If the LogOff method executes successfully, an output record is added to the response containing the following fields:
-   - If the LogOff method executes successfully, we then add an output record with a **Result Code** of 0 and an empty **Result Message**. This will indicate to the device a successful login.
+   - If the LogOff method executes successfully, we then add an output record with a **Result Code** of 0 and an empty **Result Message**. This will indicate to the device a successful log off.
