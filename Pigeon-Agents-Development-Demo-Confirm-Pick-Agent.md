@@ -47,11 +47,11 @@ Add the following code to create the Pick Items agent:
             sku = request[1];
             if (!int.TryParse(request[2], out quantityPicked))
             {
-                throw new Exception(string.Format("Pick list number {0} cannot be converted to an integer.", request[0]));
+                throw new Exception(string.Format("Quantity picked {0} cannot be converted to an integer.", request[2]));
             }
             if (!char.TryParse(request[3], out pickedStatusCode))
             {
-                throw new Exception(string.Format("Pick Status Code {0} cannot be converted to a character.", request[0]));
+                throw new Exception(string.Format("Pick Status Code {0} cannot be converted to a character.", request[3]));
             }
         }
 
