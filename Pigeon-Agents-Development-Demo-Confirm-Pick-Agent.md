@@ -60,16 +60,7 @@ Add the following code to create the Pick Items agent:
 
 ```
 
-1. **Get input parameters:** The LutPickItemsAgent starts by simply reading the input parameters, which in this case is only the pick list number. This is done in the GetInputParameters method, by reading the input parameters from the Request i.e. a property of the PVLutResponse parameter on the agent's process method). 
-2. **Query database:** an AgentsDBContext is created and the GetPickListItems method is called by passing in the pick list number from the request.
-   - If there is an error, such as no pick items being available the GetPickListItems method will throw an exception, the Process method will catch it and add an output record with a result code of 1 and the result message being the exception's message. The device will interpret any result code other than 0 as an error and speak the result message to the operator.
-   - If the GetPickListItems method executes successfully, it will return a generic list of PickItem objects which are linked to the pick list. Each PickItem object contains all the database fields mapped to the PickItem table in the database. For each PickItem object in the list, an output record will be added to the response with the following fields:
-     - **Result Code** of 0 and an empty **Result Message**. This will indicate to the device a successful attempt at getting a list of pick items
-     - **Sku** of the item to be picked.
-     - **Location** of where the item the item to be picked is located in the warehouse.
-     - **Check Digits** of at the location of the item.
-     - **Quantity To Pick** of the item the given location.
-     - **Quantity Remaining** will be set to the same value as the Quantity To Pick. This field is only used on the device to count down the quantity remaining to be picked on each item.
-     - **Description** of the item to be picked.
-     - **Quantity Picked** will be set to either 0 or the existing value if there is a value specified in the database. This field is only used on the device to update the quantity picked, which will be sent back to the server in the call to the **OdrConfirmPickAgent** agent.
-     - **Pick Status Code** will be set to empty, as this field will also only be used by the device to update the status of a pick confirmation i.e. 'R' for a complete pick and 'S' for a short pick. This field will be sent back to the server in the call to the **OdrConfirmPickAgent** agent.
+1. **Get input parameters:** The LutPickItemsAgent starts by simply reading the input parameters, which in this case they consist of the pick list number, SKU, quantity picked and the picked status code. This is done in the GetInputParameters method, by reading the input parameters from the Request i.e. a property of the PVLutResponse parameter on the agent's process method). 
+2. **Query database:** an AgentsDBContext is created and the ConfirmPick method is called by passing in the pick list number from the request.
+   - If there is an error, such as the specific pick item not existing, the ConfirmPick method will throw an exception, the Process method will catch it and in this case will re-throw it. Hence in this specific example the catch statement is not in fact necessary, but rather provided as an example of where you could handle this exception if you prefer. In an ODR agent's case, the Pigeon Voice Server will not respond to the device with an acknowledgment if an exception is thrown within the agent. Swallowing the exception within the ODR agent will result in the Pigeon Voice Server responding with the acknowledgment to the device, which will indicate to the device that the operation was successful even though it wasn't since an exception was thrown. Therefore for this reason exceptions should always be re-thrown after/if handling within the agents. This will allow the Pigeon Voice Server to handle it i.e. log it and send out an email notification.
+   - If the ConfirmPick method executes successfully, no other code is required to complete the pick confirmation operation i.e. no output record is required from an ODR agent.
