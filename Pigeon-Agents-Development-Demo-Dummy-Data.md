@@ -2,5 +2,6 @@ Now that you have created the [database](Pigeon-Agents-Development-Demo-Database
 
 1. Download and install LINQPad from here: [https://www.linqpad.net](https://www.linqpad.net)
 2. Start up LINQPad and click on "Add connection" and create a connection that points to SQL Server Instance.
-   [[/images/demo/Pigeon-Voice-Demo-LINQPad-Connection.png]]
+   [[/images/demo/Pigeon-Voice-Demo-LINQPad-Connection-01.png]]
+   [[/images/demo/Pigeon-Voice-Demo-LINQPad-Connection-02.png]]
 3. The LINQ to SQL script is available in this repository in the linq
