@@ -8,7 +8,8 @@ The Pigeon Voice Agents will be required to query data out of the demo database 
 4. In your class file, add the following using clause: **using Figlut.Server.Toolkit.Data.DB.LINQ;**
 5. Inherit your your AgentsDBContext class from the **EntityContext** that is part of the Figlut Server Toolkit.
 6. Create the default constructor for your class, which calls the EntityContext's base constructor. This constructor is used with every context that inherits the Figlut EntityContext:
-   `
+   
+```C#
 
         public AgentsDBContext(
             DataContext db,
@@ -21,10 +22,11 @@ The Pigeon Voice Agents will be required to query data out of the demo database 
         {
         }
 
-   `
+```
+
 6. Create a factory method that allows you to easily create an instance of the AgentsDBContext.
 
-   `
+```C#
 
         public static AgentsDBContext Create()
         {
@@ -39,10 +41,12 @@ The Pigeon Voice Agents will be required to query data out of the demo database 
                 null);
         }
 
-   `
+```
+
 7. Several methods will be needed to query and update users, pick lists and pick items. The LINQ SQL query methods pretty self explanatory. Below is the complete code  for the AgentsDBContext. 
 
-`
+```C#
+
     #region Using Directives
 
     using System;
@@ -213,4 +217,4 @@ The Pigeon Voice Agents will be required to query data out of the demo database 
         #endregion //Methods
     }
 
-`
+```
