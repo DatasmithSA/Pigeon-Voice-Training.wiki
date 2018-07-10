@@ -8,8 +8,7 @@ In order to use the PVWebClient in your application, you will need to reference 
   - **Username & Password:** of an authorised Windows user. The username and password is only necessary if the **REST Service User Authentication** setting is enabled on the server, which will enable Windows Authentication on the REST API. If this setting is disabled, the username and password may be omitted i.e. nulls can be passed in.
   - **Timeout:** the web request timeout when calling the Pigeon Voice REST API with the the PVWebClient.
 
-  '
-
+```C#
 
         private static PVWebClient CreatePigeonVoiceWebClient()
         {
@@ -19,14 +18,13 @@ In order to use the PVWebClient in your application, you will need to reference 
                 "password", 30000);
         }
 
-
-  ' 
+```
 
 Although more features are in the development pipeline, the following functions are currently available through the REST API and and PVWebClient:
 
 * **ConnectionTest**: performing a connection test to ensure the Pigeon Voice Server is online and accessible. The function returns back the logged in user.
 
-  '
+```C#
 
         private static void ConnectionTest()
         {
@@ -38,11 +36,11 @@ Although more features are in the development pipeline, the following functions 
             Console.WriteLine("Logged in user: {0}", userName);
         }
 
-  '
+```
 
 * **GetConnectedDevices**: returns a list of **DeviceInfo** objects representing devices that are currently connected to the Pigeon Voice Server. Each device DeviceInfo object provides, the OperatorId that is currently logged in on the device, the device ID (serial number), the last message that was received from the device, the date/time on the device as well as the server date/time of the last message request.
 
-  '
+```C#
 
        private static void GetConnectedDevices()
         {
@@ -61,11 +59,11 @@ Although more features are in the development pipeline, the following functions 
             });
         }
 
-  '
+```
 
 * **GetAgentData:** calls a Pigeon Web Agent with a set of input parameters and lists the list of records returned by the Agent. In the example below we're calling an example Web Agent described on this [page](Pigeon-Agents-Development-Web-Agent).
 
-  '
+```C#
 
         private static void GetAgentData()
         {
@@ -89,4 +87,4 @@ Although more features are in the development pipeline, the following functions 
             response.Records.ForEach(record => Console.WriteLine(record.ToString()));
         }
 
-  '
+```
