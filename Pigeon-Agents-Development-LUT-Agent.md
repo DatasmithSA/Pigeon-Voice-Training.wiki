@@ -15,12 +15,7 @@ In this example we will create a simple LUT agent that writes out the default re
 7. The custom properties sent by the Task/Voice Application are held within the Request's **InputRecordFieldValues** property which is simply a generic list of strings. They can also be accessed directly via an a zero based index on the Request's indexer property e.g. response.Request[0] will return the input record's first field/column.
 8. Resonse records can be added with the **AddRecord** method on the PVLutResponse object. A record is simply a list of strings which will be returned to the device. Multiple records can be added to the response making up a table of records.
 
-
-
-'
-
-
-
+```C#
 
     #region Using Directives
 
@@ -59,4 +54,4 @@ In this example we will create a simple LUT agent that writes out the default re
         #endregion //Methods
     }
 
-'
+```
