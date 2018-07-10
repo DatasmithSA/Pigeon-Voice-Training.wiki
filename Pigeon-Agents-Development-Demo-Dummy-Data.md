@@ -108,5 +108,7 @@ PickItems.OrderBy (pi => pi.Location).Dump();
 
 4. In the "Language" drop down menu in LINQPad, select the "C# Statements" option.
 5. In the "Connection" drop down menu in LINQPad, select your PigeonVoiceDemo database.
-6. Run the script. After executing the script the bottom lines of the script dump (query) the contents of the tables and display them.
+6. Run the script. After executing the script the bottom lines of the script dump (query) the contents of the tables and display the records.
    [[/images/demo/Pigeon-Voice-Demo-LINQPad-Dummy-Data.png]]
+
+N.B. you can edit the script as you please to change the data or to add new records. After running through the demo Voice Application, you will also need to rerun the script to reset the dummy data in the database.
