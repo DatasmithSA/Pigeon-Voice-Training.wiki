@@ -12,7 +12,7 @@ Now that you have created the [database](Pigeon-Agents-Development-Demo-Database
    - 1 Pick List header
    - 3 Pick Items linked to the Pick List header
 
-`
+```C#
 
 PickItems.DeleteAllOnSubmit(PickItems);
 PickLists.DeleteAllOnSubmit(PickLists);
@@ -104,6 +104,7 @@ Users.Dump();
 PickLists.Dump();
 PickItems.OrderBy (pi => pi.Location).Dump();
 
-`
+```
+
 4. In the "Language" drop down menu in LINQPad, select the "C# Statements" option.
 5. In the "Connection" drop down menu in LINQPad, select your PigeonVoiceDemo database.
