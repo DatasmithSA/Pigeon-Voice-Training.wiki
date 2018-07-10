@@ -1,4 +1,4 @@
-After [creating a Pigeon Voice Agents library](Pigeon-Agents-Development-Agents-Library), follow the initial steps in create a LUT agent, by adding a class, inheriting the class from the PVLutAgentBase and overriding the base class' Process method.
+After [creating a Pigeon Voice Agents library](Pigeon-Agents-Development-Agents-Library), follow the initial steps in creating a LUT agent, by adding a class, inheriting from the PVLutAgentBase class and overriding the base class' Process method.
 
 Add the following code to create the Login agent:
 
