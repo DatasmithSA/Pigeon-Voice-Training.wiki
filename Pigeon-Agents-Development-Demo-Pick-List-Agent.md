@@ -4,6 +4,18 @@ Add the following code to create the Pick List agent:
 
 ```C#
 
+    #region Using Directives
+
+    using System;
+    using System.Collections.Generic;
+    using Pigeon.Voice.SDK.AgentBase.TCP_IP;
+    using Pigeon.Voice.SDK.Sockets.LUT;
+    using Pigeon.Voice.SDK.Sockets;
+    using Pigeon.Voice.Demo.Agents.Data.DB;
+    using Pigeon.Voice.Demo.Agents.Data.ORM;
+
+    #endregion //Using Directives
+
     public class LutPickListAgent : PVLutAgentBase
     {
         #region Methods
