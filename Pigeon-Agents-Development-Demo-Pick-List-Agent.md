@@ -1,5 +1,7 @@
 After [creating a Pigeon Voice Agents library](Pigeon-Agents-Development-Agents-Library), follow the initial steps in creating a LUT agent, by adding a class, inheriting from the PVLutAgentBase class and overriding the base class' Process method.
 
+N.B. keep in mind that a LUT message from the Voice Application on the device is synchronous. Therefore every LUT agent is required to provide/add at least one output record to the response.
+
 Add the following code to create the Pick List agent:
 
 ```C#
