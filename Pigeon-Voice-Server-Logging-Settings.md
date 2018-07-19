@@ -7,3 +7,5 @@ Settings related to logging to a text file, the console, Windows Event Viewer or
 * **Event Log Name:** he name of the Windows Event Log to log to.
 * **Logging Level:** The extent of messages being logged: None = logging is disabled, Minimum = logs server start/stop and exceptions, Normal = logs additional information messages, Maximum = logs all requests and responses to the server.
 * **Log To Database:** Whether or not to log errors, requests and responses to the server database.
+* **EnableDatabaseLogPurgeJob** Whether or not to purge (delete) historical database log entries that are older than a specific number of days.
+* **DatabaseLogEntriesDaysToKeep** The number of days of database log entries to keep i.e. entries older than the specified number of days will be purged if the Database Log Purge Job is enabled.
