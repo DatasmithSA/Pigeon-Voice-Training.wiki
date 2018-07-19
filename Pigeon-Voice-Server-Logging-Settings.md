@@ -8,5 +8,5 @@ Settings related to logging to a text file, the console, Windows Event Viewer or
 * **Logging Level:** The extent of messages being logged: None = logging is disabled, Minimum = logs server start/stop and exceptions, Normal = logs additional information messages, Maximum = logs all requests and responses to the server.
 * **Log To Database:** Whether or not to log errors, requests and responses to the server database.
 * **Enable Database Log Purge Job** Whether or not to purge (delete) historical database log entries that are older than a specific number of days.
-* **Next Execution Date Time** The date and time that the Database Log Purge Job will execute. N.B. value must be set in valid .NET Date Time format.
+* **Next Execution Date Time** The date and time that the Database Log Purge Job will execute. N.B. value must be in this format: yyyy-MM-ddTHH:mm:ss
 * **Database Log Entries Days To Keep** The number of days of database log entries to keep i.e. entries older than the specified number of days will be purged if the Database Log Purge Job is enabled.
