@@ -13,3 +13,9 @@ As mentioned in the [Logging Settings](Pigeon-Voice-Server-Logging-Settings) the
 When running the Pigeon Voice Server in console mode, The **Database Log Purge Job** can be seen getting initiated and executing automatically.
 
 [[/images/manager/LogPurgeJobRunning.png]]
+
+The activity for the **Database Log Purge Job** is also logged in both the database and in the Windows Event Log:
+
+[[/images/manager/LogPurgeJobNextExecutionEventLog.png]]
+
+[[/images/manager/LogPurgeJobSuccessEventLog.png]]
