@@ -39,3 +39,5 @@ We began with an empty SQL Server 2012 Express database which is limited to a si
 * **Maximun size of SQL Server 2012 Express Database:** 10GB = 10000MB
 * **Days to reach Database Disk Usage Limit (at 36 pickers):** 10000MB / 244MB = 41 days
 * **Hours to reach Database Disk Usage Limit (at 36 pickers):** 10000MB / 30.5MB = 327 hours
+
+In order to manage the size of the Pigeon Database Log, the next section will cover [Database Log Purging](Pigeon-Voice-Server-Database-Log-Purging). This is a feature provided by the Pigeon Voice Server in order automatically purge (delete) historical log entries.
