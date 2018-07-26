@@ -1,6 +1,6 @@
 Due the considerations mentioned in the [Database Log Disk Usage](Pigeon-Voice-Server-Database-Log-Disk-Usage)   section, it is important to perform regular house cleaning on the Pigeon Voice Database. In order to manage the size of the Pigeon database log, the Pigeon Voice Server provides a feature that enables purging (deleting) of the historical log entries from the database automatically.
 
-The **Database Log Purge Job** is executed daily by the Pigeon Voice Server at a time that can be configured. Once the job has executed its **Next Execution Date Time** setting is then updated to the following day at the same time i.e. 24 hours later. The number of historical log entries that are kept is determined by the **Database Log Entries Days To Keep** setting e.g. changing this setting to 10 will keep only log entries for the last 10 days and delete entries older than that.
+The **Database Log Purge Job** is executed daily by the Pigeon Voice Server at a time that can be configured. Once the job has executed its **Next Execution Date Time** setting is then updated to the following day at the same time i.e. 24 hours later. The number of historical log entries that are kept is determined by the **Database Log Entries Days To Keep** setting e.g. changing this setting to 10 will keep only log entries for the last 10 days and delete entries older than that when the purge job runs.
 
 As mentioned in the [Logging Settings](Pigeon-Voice-Server-Logging-Settings) the following settings are relevant to the purging of the database log:
 
