@@ -10,7 +10,7 @@ As mentioned in the [Logging Settings](Pigeon-Voice-Server-Logging-Settings) the
 
 [[/images/manager/LogPurgeJobSettings.png]]
 
-When running the Pigeon Voice Server in console mode, The **Database Log Purge Job** can be seen getting initiated and executing automatically.
+When running the Pigeon Voice Server in console mode, The **Database Log Purge Job** can be seen getting initiated and executing automatically in the background.
 
 [[/images/manager/LogPurgeJobRunning.png]]
 
