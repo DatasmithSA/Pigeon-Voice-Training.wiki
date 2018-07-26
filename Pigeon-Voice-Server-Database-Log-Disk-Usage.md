@@ -3,7 +3,7 @@ When having the **Log To Database** setting enabled, the Pigeon Voice Server wil
 There can be many factors that determine the database disk usage/growth such as:
 
 * **Number Of Operators** the more operators are working in the warehouse the more database log entries you can expect.
-* **Number of Hours in a Shift:** the number of hours pick for in a warehouse.
+* **Number of Hours in a Shift:** the number of hours operators work for in a single shift.
 * **Number of Shifts / Day:** is there only a single shift per day or is are there day and night shifts.
 * **Number Of Messages / Hour :** the more messages are sent/received by the Pigeon Voice Server the quicker the database log will grow. This could be based on:
   - How much work is assigned to each operator i.e. how many picks they have to complete in a day/hour etc.
