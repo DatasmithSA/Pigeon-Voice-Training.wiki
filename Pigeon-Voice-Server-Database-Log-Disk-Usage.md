@@ -1,0 +1,1 @@
+When having the **Log To Database** setting enabled, the Pigeon Voice Server will generate a substantial of data in its PigeonVoice SQL Server database.
