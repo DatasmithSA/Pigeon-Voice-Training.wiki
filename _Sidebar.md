@@ -25,6 +25,7 @@
     - [Pigeon Log Viewer](Pigeon-Voice-Server-Log-Viewer)
     - [Windows Event Log](Pigeon-Voice-Server-Windows-Event-Log)
     - [Database Log Disk Usage](Pigeon-Voice-Server-Database-Log-Disk-Usage)
+    - [Database Log Purging](Pigeon-Voice-Server-Database-Log-Purging)
   - [View Connected Devices](Pigeon-Voice-Server-View-Connected-Devices)
   - [Licensing](Pigeon-Voice-Server-Licensing)
   - [Software Support Plan](Pigeon-Voice-Server-SSP)
