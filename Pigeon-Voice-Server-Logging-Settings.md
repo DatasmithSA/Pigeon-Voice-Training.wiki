@@ -7,6 +7,6 @@ Settings related to logging to a text file, the console, Windows Event Viewer or
 * **Event Log Name:** he name of the Windows Event Log to log to.
 * **Logging Level:** The extent of messages being logged: None = logging is disabled, Minimum = logs server start/stop and exceptions, Normal = logs additional information messages, Maximum = logs all requests and responses to the server.
 * **Log To Database:** Whether or not to log errors, requests and responses to the server database.
-* **Enable Database Log Purge Job** Whether or not to purge (delete) historical database log entries that are older than a specific number of days.
-* **Database Log Purge Job Next Execution Date Time** The date and time that the Database Log Purge Job will execute. N.B. if the value is being updated in the settings file manually, the value of the DatabaseLogPurgeJobNextExecutionDateTimeSerialized setting must be set in the following format: yyyy-MM-ddTHH:mm:ss
-* **Database Log Entries Days To Keep** The number of days of database log entries to keep i.e. entries older than the specified number of days will be purged if the Database Log Purge Job is enabled.
+* **Enable Database Log Purge Job:** Whether or not to purge (delete) historical database log entries that are older than a specific number of days.
+* **Database Log Purge Job Next Execution Date Time:** The date and time that the Database Log Purge Job will execute. N.B. if the value is being updated in the settings file manually, the value of the DatabaseLogPurgeJobNextExecutionDateTimeSerialized setting must be set in the following format: yyyy-MM-ddTHH:mm:ss
+* **Database Log Entries Days To Keep:** The number of days of database log entries to keep i.e. entries older than the specified number of days will be purged if the Database Log Purge Job is enabled.
