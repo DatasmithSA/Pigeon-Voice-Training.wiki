@@ -11,7 +11,7 @@ Settings related to the socket server handling LUT and ODR requests from voice d
 * **Socket Server Return Response On Lut Agent Exceptions:** Whether or not to return a result to the client when exceptions are thrown by LUT socket agents.
 * **Socket Client Date Time Format:** The date time format used in the messages being sent by the client in LUT and ODR messages.
 
-Connection Management Settings: the following settings allow for fine tuning the connection between the voice devices and Pigeon Voice Socket Server.
+**Connection Management Settings**: the following settings allow for fine tuning the connection between the voice devices and Pigeon Voice Socket Server.
 
 * **SocketServerEnableNoDelay:** When No Delay is disabled, the socket server will not respond to a client by sending a packet over the network until it has collected a significant amount of outgoing data. Enabling No Delay will respond to clients immediately.
 * **SocketServerEnableLinger:** Whether or not the server should wait a certain amount of time before closing the connection to the client. This gives the client time to handle response to prevent server closing the connection prematurely. Socket clients should close the connection before the server does.
