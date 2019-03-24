@@ -4,13 +4,13 @@ Settings related to the REST web service API if using HTTP requests from voice d
 * **Rest Service Use Authentication:** Whether or not the service should authenticate clients attempting to consume the service.
 * **Rest Service Include Exception Detail In Response:** Whether or not to include the exception details including the stack trace in the web response when an unhandled exception occurs.
 * **Rest Service Text Response Encoding:** Encoding to used on the text response from the service.
+* **Rest Service Include Type Names In Json Response:** Whether or not to include the type names in the JSON serialized responses from the web service.
 * **Rest Service Max Buffer Pool Size:** The maximum amount of memory allocated, in bytes, for the buffer manager that manages the buffers required by endpoints that use this binding.
 * **Rest Service Max Buffer Size:** The maximum amount of memory allocated, in bytes, for use by the manager of the message buffers that receive messages from the channel.
 * **Rest Service Max Received Message Size:** The maximum size, in bytes, for a message that can be processed by the binding.
 * **Rest Service Trace Http Messages:** Whether to trace and log HTTP messages.
 * **Rest Service Trace Http Message Headers:** Whether to trace and log HTTP headers.
 * **Rest Service Audit Service Calls:** Whether to audit (log) calls on this web service.
-* **Rest Handle Exceptions On Client Connection Accepted:** Whether or not the server will handle exceptions (logging and email notifications) after HTTP client connections have been accepted. If set to true, exception handling is optional in your custom agents.
-* **Rest Return Response On Agent Exceptions:** Whether or not to return a result to the client when exceptions are thrown by web agents.
+* **Rest Service Handle Exceptions On Client Connection Accepted:** Whether or not the server will handle exceptions (logging and email notifications) after HTTP client connections have been accepted. If set to true, exception handling is optional in your custom agents.
+* **Rest Service Return Response On Agent Exceptions:** Whether or not to return a result to the client when exceptions are thrown by web agents.
 * **Rest Client Date Time Format:** The date time format used in the messages being sent by the client in web requests.
-* **Include Type Names In Json Response:** Whether or not to include the type names in the JSON serialized responses from the web service.
