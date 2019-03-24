@@ -11,6 +11,11 @@ Settings related to the REST web service API if using HTTP requests from voice d
 * **Rest Service Trace Http Messages:** Whether to trace and log HTTP messages.
 * **Rest Service Trace Http Message Headers:** Whether to trace and log HTTP headers.
 * **Rest Service Audit Service Calls:** Whether to audit (log) calls on this web service.
+* **Rest Service Service Ftp Directory:** Directory where files get uploaded to by an FTP client.
+* **Rest Service Max Concurrent Calls:** The number of concurrent calls that can be made – under .NET 4 defaults to 16 x number of cores.
+* **Rest Service Max Concurrent Sessions**: he number of concurrent sessions that can be in in flight – under .NET 4 defaults to 100 x number of cores.
+* **Rest Service Max Concurrent Instances:** The number of service implementation objects that are in use – defaults to the sum of MaxConcurrentCalls + MaxConcurrentSessions.
+* **Rest Service Performance Counter Scope:** The scope of the performance counters to enable on the service in order to view the counters with Windows perfmon.exe.
 * **Rest Service Handle Exceptions On Client Connection Accepted:** Whether or not the server will handle exceptions (logging and email notifications) after HTTP client connections have been accepted. If set to true, exception handling is optional in your custom agents.
 * **Rest Service Return Response On Agent Exceptions:** Whether or not to return a result to the client when exceptions are thrown by web agents.
 * **Rest Client Date Time Format:** The date time format used in the messages being sent by the client in web requests.
