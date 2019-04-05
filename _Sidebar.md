@@ -14,11 +14,12 @@
   - [Configuration](Pigeon-Voice-Server-Configuration)
     - [Application Settings](Pigeon-Voice-Server-Application-Settings)
     - [Logging Settings](Pigeon-Voice-Server-Logging-Settings)
+    - [Email Settings](Pigeon-Voice-Server-Email-Settings)
+    - [Threading Settings](Pigeon-Voice-Server-Threading-Settings)
     - [Database Settings](Pigeon-Voice-Server-Database-Settings)
     - [REST Service Settings](Pigeon-Voice-Server-REST-Service-Settings)
     - [Socket Server Settings](Pigeon-Voice-Server-Socket-Server-Settings)
     - [Agents Settings](Pigeon-Voice-Server-Agents-Settings)
-    - [Email Settings](Pigeon-Voice-Server-Email-Settings)
     - [UI Settings](Pigeon-Voice-Server-UI-Settings)
   - [Running the Server](Pigeon-Voice-Server-Running-the-Server)
   - Logging:
