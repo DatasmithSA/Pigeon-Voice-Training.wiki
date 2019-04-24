@@ -21,5 +21,5 @@ In order to install and run the Pigeon Voice Server, the following minimum syste
     - 15008 (incoming): TCP/IP LUT Port
     - 15009 (incoming): TCP/IP ODR Port
     - SMTP Ports: 
-      - 21 (outgoing): Exchange SMTP Server Port (if using Microsoft Exchange for emails notifications)
+      - 25 (outgoing): Exchange SMTP Server Port (if using Microsoft Exchange for emails notifications)
       - 587 (outgoing): GMail SMTP Server Port (if using GMail for GMail notifications)
