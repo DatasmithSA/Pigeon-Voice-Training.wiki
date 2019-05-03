@@ -2,7 +2,7 @@ In order to install and run the Pigeon Voice Server, the following minimum syste
 
 * **Hardware Requirements:**
 
-  - Hard Disk Space: 40GB (minimum) / 100GB (recommended)
+  - Hard Disk Space: 40GB (minimum) / 120GB (recommended)
   - RAM (minimum): 4GB DDR (minimum) / 8GB (recommended)
   - CPU: Intel i5 or i7 (quad core), 2.5GHz (or better)
 
