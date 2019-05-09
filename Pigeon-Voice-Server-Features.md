@@ -9,7 +9,6 @@ The **Pigeon Voice Server** provides the following features:
   - **Voice Direct:** compatible with Vocollect's Voice Direct Task and Voice Application, thus allowing server 
 * **Logging:** Logs all requests to its SQL Server Database, Windows Event Log, Log File and Console.
 * **Email Notifications:** on exceptions for both the server itself as well as requests from voice devices.
-side integrators to handle requests from Voice Direct.
 * **Exception Handling:** server can be configured to automatically handle exceptions (logging, emails etc.) or it can be disabled allowing custom agents to handle the exceptions.
 * **Dual Running Mode:** the server can be run as a:
   - **Windows Service:** without requiring a Microsoft IIS web server to be installed and configured on the Windows server.
