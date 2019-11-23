@@ -1,4 +1,4 @@
-Settings related to the Host Monitor Job that can be configure to ping a host (e.g. WMS), log the replies and trigger email alerts:
+Settings related to the Host Monitor Job that can be configured to ping a host (e.g. WMS), log the replies and trigger email alerts based on a ping failure threshold:
 
 * **Enable Host Monitor Job:** Whether or not the ping job is enabled to monitor a given host as being online or offline.
 * **Host Monitor Job Execution Interval:** How often (in milliseconds) the host monitor should execute the ping requests to monitor the specified host.
