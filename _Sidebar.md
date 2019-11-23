@@ -20,7 +20,8 @@
     - [REST Service Settings](Pigeon-Voice-Server-REST-Service-Settings)
     - [Socket Server Settings](Pigeon-Voice-Server-Socket-Server-Settings)
     - [Agents Settings](Pigeon-Voice-Server-Agents-Settings)
-    - [UI Settings](Pigeon-Voice-Server-UI-Settings)
+    - [Host Monitor Settings](Host-Monitor-Settings)
+    - [Configuration Manager Settings](Pigeon-Voice-Server-UI-Settings)
   - [Running the Server](Pigeon-Voice-Server-Running-the-Server)
   - Logging:
     - [Pigeon Log Viewer](Pigeon-Voice-Server-Log-Viewer)
