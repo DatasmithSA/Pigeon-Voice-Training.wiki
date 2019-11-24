@@ -3,28 +3,28 @@ If email notifications are enabled on the Pigeon Voice Server, it will trigger a
 Below is an example of such an email alert:
 
 > This is a test error.
-
+>
 > at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.ExecuteAgent(TcpClient client, NetworkStream networkStream, PVDatabaseContext entityContext, PVSocketRequest request, PVLutResponse response) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 218_
 >    _at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.OnClientConnectionAccepted(TcpClient client) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 156
-
+>
 > *** Event Details ***
-
+>
 > Client IP: 192.168.0.28
-
+>
 > Thread ID: 6
-
+>
 > Command Name: ConfirmPickAgent
-
+>
 > Request Date (original format) Client : 2019-11-22 14:09:47
-
+>
 > Request Date Client : 22/11/2019 14:09:47
-
+>
 > Request Date Server: 22/11/2019 14:09:47
-
+>
 > Device ID: 12345678
-
+>
 > Operator ID: john
-
-
-
+>
+>
+>
 > Email originated from host: WORKGROUP\PIGEON-VOICE-SERVER-HOST
