@@ -8,12 +8,19 @@ _This is a test error._
 _*** Event Details ***_
 
 _Client IP: 127.0.0.1_
+
 _Thread ID: 6_
+
 _Command Name: DigisticsGetCompanyMessageAgent_
+
 _Request Date (original format) Client : 2019-11-22 14:09:47_
+
 _Request Date Client : 22/11/2019 14:09:47_
+
 _Request Date Server: 22/11/2019 14:09:47_
+
 _Device ID: 12345678_
+
 _Operator ID: luckyboyn_
 
 
