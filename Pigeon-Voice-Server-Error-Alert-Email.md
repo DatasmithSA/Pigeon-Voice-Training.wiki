@@ -1,4 +1,4 @@
-If email notifications are enabled on the Pigeon Voice Server, it will trigger an email alert to the default email recipients whenever an exception occurs on Pigeon Voice Server and/or in a custom agent e.g. a missing parameter sent by a device, connection error to a device or host system (e.g. WMS) etc. Full details of the exception as well as the event details are logged and emailed. The name of the host running the Pigeon Voice Server is also included in the email alert. Below is an example of such an email alert:
+If email notifications are enabled on the Pigeon Voice Server, it will trigger an email alert to the default email recipients whenever an exception occurs on Pigeon Voice Server and/or in a custom agent e.g. a missing parameter sent by a device, connection error to a device or host system (e.g. WMS) etc. Full details of the exception as well as the event details are logged and emailed. The name of the host running the Pigeon Voice Server is also included in the email alert in order to identify on which server the error occurred. Below is an example of such an email alert:
 
 _This is a test error._
 
