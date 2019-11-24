@@ -7,7 +7,7 @@ _This is a test error._
 
 _*** Event Details ***_
 
-_Client IP: 127.0.0.1_
+_Client IP: 192.168.0.28_
 
 _Thread ID: 6_
 
