@@ -27,7 +27,7 @@ Below is an example of such an email alert:
 >
 > Operator ID: John
 >
-> Raw Message: ConfirmPickAgent,2019-11-24,12:08:17,12345678,luckyboyn,luckyboyn
+> Raw Message: ConfirmPickAgent,2019-11-24,12:08:17,12345678,John,0213,12
 >
 >
 >
