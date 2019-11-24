@@ -17,6 +17,8 @@ Below is an example of such an email alert:
 >
 > Command Name: ConfirmPickAgent
 >
+> Raw Message: ConfirmPickAgent(12345678,john,342,12)
+>
 > Request Date (original format) Client : 2019-11-22 14:09:47
 >
 > Request Date Client : 22/11/2019 14:09:47
