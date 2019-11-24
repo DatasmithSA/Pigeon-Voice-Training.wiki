@@ -5,8 +5,8 @@ One can set the number of pings to perform per execution of the Host Monitor Job
 Below is a sample email alert that was sent where more than 5 pings failed out of 10. Which would be a a good indication that the network is down or unstable.
 
 >Pigeon Voice Server - Host Monitor - Ping Failure
-
-*** Host Monitor Settings ***
+>
+>*** Host Monitor Settings ***
         Host Monitor Job Execution Interval: 10000ms
         Ping Requests Per Job Execution: 10
         Email Alert Failure Threshold: 5
