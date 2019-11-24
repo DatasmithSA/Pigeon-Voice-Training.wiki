@@ -13,7 +13,7 @@ The **Pigeon Voice Server** provides the following features:
   - **Log Purge Job:** can be configured to delete historical log entries daily based on a certain criteria e.g. delete log entries older than 7 days.
 * **Email Notifications:** on exceptions for both the server itself as well as requests from voice devices.
 * **Exception Handling:** server can be configured to automatically handle exceptions (logging, emails etc.) or it can be disabled allowing custom agents to handle the exceptions.
-* **Host Monitor Job:** can be configured to ping a host (e.g. WMS), log the replies and trigger email alerts based on a ping failure threshold.
+* **Host Monitor Job:** used to identify and diagnose network failures Pigeon Voice Server and a host, such as a WMS. Can configured to ping a host (e.g. WMS), log the replies and trigger email alerts based on a ping failure threshold.
 * **Dual Running Mode:** the server can be run as a:
   - **Windows Service:** without requiring a Microsoft IIS web server to be installed and configured on the Windows server.
   - **Console Application:** for testing and debugging in order to view requests and responses in real-time.
