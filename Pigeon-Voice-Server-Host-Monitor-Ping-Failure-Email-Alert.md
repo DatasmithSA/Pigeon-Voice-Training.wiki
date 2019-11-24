@@ -4,7 +4,7 @@ One can set the number of pings to perform per execution of the Host Monitor Job
 
 The Host Monitor settings as well as the ping replies  are included in the email. The name of the host running the Pigeon Voice Server is also included in the email alert in order to determine on which server the error occurred. 
 
-Below is a sample email alert that was sent where more than 5 pings failed out of 10. Which would be a a good indication that the network is down or unstable.
+Below is an example email alert that was sent where more than 5 pings failed out of 10. This would be a a good indication that the network is unstable or even down.
 
 >Pigeon Voice Server - Host Monitor - Ping Failure
 >
