@@ -7,25 +7,24 @@ _This is a test error._
    _at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.ExecuteAgent(TcpClient client, NetworkStream networkStream, PVDatabaseContext entityContext, PVSocketRequest request, PVLutResponse response) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 218_
    _at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.OnClientConnectionAccepted(TcpClient client) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 156_
 
-_*** Event Details ***_
+> *** Event Details ***
 
-_Client IP: 192.168.0.28_
+> Client IP: 192.168.0.28
 
-_Thread ID: 6_
+> Thread ID: 6
 
-_Command Name: ConfirmPickAgent_
+> Command Name: ConfirmPickAgent
 
-_Request Date (original format) Client : 2019-11-22 14:09:47_
+> Request Date (original format) Client : 2019-11-22 14:09:47
 
-_Request Date Client : 22/11/2019 14:09:47_
+> Request Date Client : 22/11/2019 14:09:47
 
-_Request Date Server: 22/11/2019 14:09:47_
+> Request Date Server: 22/11/2019 14:09:47
 
-_Device ID: 12345678_
+> Device ID: 12345678
 
-_Operator ID: john_
-
-
+> Operator ID: john
 
 
-_Email originated from host: WORKGROUP\PIGEON-VOICE-SERVER-HOST_
+
+> Email originated from host: WORKGROUP\PIGEON-VOICE-SERVER-HOST
