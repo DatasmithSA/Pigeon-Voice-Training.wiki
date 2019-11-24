@@ -11,7 +11,7 @@ _Client IP: 127.0.0.1_
 
 _Thread ID: 6_
 
-_Command Name: DigisticsGetCompanyMessageAgent_
+_Command Name: ConfirmPickAgent_
 
 _Request Date (original format) Client : 2019-11-22 14:09:47_
 
@@ -21,7 +21,7 @@ _Request Date Server: 22/11/2019 14:09:47_
 
 _Device ID: 12345678_
 
-_Operator ID: luckyboyn_
+_Operator ID: john_
 
 
 
