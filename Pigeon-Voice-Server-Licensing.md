@@ -1,6 +1,6 @@
 Due to most customers not providing an internet connection from the voice server, we provide an offline file based licensing.
 
-* Licensing:
+* **Licensing:**
   - **Server/Site License:** locked per server or per site:
   - **CAL (Client Access License)**: a certain number of devices can connect.
   - **Demo License** available.
