@@ -34,15 +34,25 @@ Below is a sample email alert that was sent where more than 5 pings failed out o
 >
 > *** Ping Replies ***
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
+>
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
+>
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
+>
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
+>
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
+>
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
+>
 >Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=81ms : TTL=64 : Dont Fragment=True : Buffer Size=32
+>
 >Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=5ms : TTL=64 : Dont Fragment=True : Buffer Size=32
+>
 >Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=4ms : TTL=64 : Dont Fragment=True : Buffer Size=32
+>
 >Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=6ms : TTL=64 : Dont Fragment=True : Buffer Size=32
-
-
+>
+>
+>
 > Email originated from host: WORKGROUP\PAULKOLOZSV38D1
