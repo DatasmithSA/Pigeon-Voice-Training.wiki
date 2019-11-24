@@ -9,7 +9,7 @@ The **Pigeon Voice Server** provides the following features:
   - **Voice Direct:** compatible with Vocollect's Voice Direct Task and Voice Application, thus allowing server 
 * **Zebra Compatibility:**
   - **Dialog Builder/TekSpeech Pro:** compatible with Vocollect Tasks compiled with Zebra's Dialog Builder targeting TekSpeech Connector middleware i.e. TekSpeech Pro (https://www.zebra.com/us/en/support-downloads/software/developer-tools/tekspeech-pro.html) which is now obsolete can be replaced with Pigeon Voice Server.
-* **Logging:** Logs all requests to its SQL Server Database, Windows Event Log, Log File and Console.
+* **Logging:** logs all requests to its SQL Server Database, Windows Event Log, Log File and Console.
   - **Log Purge Job:** can be configured to delete historical log entries daily based on a certain criteria e.g. delete log entries older than 7 days.
 * **Email Notifications:** on exceptions for both the server itself as well as requests from voice devices.
 * **Exception Handling:** server can be configured to automatically handle exceptions (logging, emails etc.) or it can be disabled allowing custom agents to handle the exceptions.
