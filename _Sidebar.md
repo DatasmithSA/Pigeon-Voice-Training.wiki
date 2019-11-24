@@ -28,6 +28,9 @@
     - [Windows Event Log](Pigeon-Voice-Server-Windows-Event-Log)
     - [Database Log Disk Usage](Pigeon-Voice-Server-Database-Log-Disk-Usage)
     - [Database Log Purging](Pigeon-Voice-Server-Database-Log-Purging)
+  - Email Alerts:
+    - [Error Email Alert](Pigeon-Voice-Server-Error-Email-Alert)
+    - [Host Monitor Ping Failure Email Alert](Pigeon-Voice-Server-Host-Monitor-Ping-Failure-Email-Alert)
   - [View Connected Devices](Pigeon-Voice-Server-View-Connected-Devices)
   - [Licensing](Pigeon-Voice-Server-Licensing)
   - [Software Support Plan](Pigeon-Voice-Server-SSP)
