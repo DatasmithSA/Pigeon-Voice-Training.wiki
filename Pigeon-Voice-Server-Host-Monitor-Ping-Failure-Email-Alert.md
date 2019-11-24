@@ -7,9 +7,9 @@ Below is a sample email alert that was sent where more than 5 pings failed out o
 >Pigeon Voice Server - Host Monitor - Ping Failure
 >
 >*** Host Monitor Settings ***
-        Host Monitor Job Execution Interval: 10000ms
-        Ping Requests Per Job Execution: 10
-        Email Alert Failure Threshold: 5
+>        Host Monitor Job Execution Interval: 10000ms
+>        Ping Requests Per Job Execution: 10
+>        Email Alert Failure Threshold: 5
 
 *** Ping Request ***
         Ping Host: 192.168.8.104
