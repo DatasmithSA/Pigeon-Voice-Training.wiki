@@ -4,35 +4,35 @@ One can set the number of pings to perform per execution of the Host Monitor Job
 
 Below is a sample email alert that was sent where more than 5 pings failed out of 10. Which would be a a good indication that the network is down or unstable.
 
-_Pigeon Voice Server - Host Monitor - Ping Failure_
+Pigeon Voice Server - Host Monitor - Ping Failure
 
-_*** Host Monitor Settings ***_
-        _Host Monitor Job Execution Interval: 10000ms_
-        _Ping Requests Per Job Execution: 10_
-        _Email Alert Failure Threshold: 5_
+*** Host Monitor Settings ***
+        Host Monitor Job Execution Interval: 10000ms
+        Ping Requests Per Job Execution: 10
+        Email Alert Failure Threshold: 5
 
-_*** Ping Request ***_
-        _Ping Host: 192.168.8.104_
-        _Ping Request TTL: 128_
-        _Ping Request Don't Fragment: True_
-        _Ping Request Timeout: 1000ms_
-        _Ping Request Data: Pigeon Voice Server ICMP echo!!!_
+*** Ping Request ***
+        Ping Host: 192.168.8.104
+        Ping Request TTL: 128
+        Ping Request Don't Fragment: True
+        Ping Request Timeout: 1000ms
+        Ping Request Data: Pigeon Voice Server ICMP echo!!!
 
-_*** Ping Response Results ***_
-        _Succeeded: 4_
-        _Failed: 6_
+*** Ping Response Results ***
+        Succeeded: 4
+        Failed: 6
 
-_*** Ping Replies ***_
-        _Failure : Reply from 192.168.8.104 : Status=TimedOut_
-        _Failure : Reply from 192.168.8.104 : Status=TimedOut_
-        _Failure : Reply from 192.168.8.104 : Status=TimedOut_
-        _Failure : Reply from 192.168.8.104 : Status=TimedOut_
-        _Failure : Reply from 192.168.8.104 : Status=TimedOut_
-        _Failure : Reply from 192.168.8.104 : Status=TimedOut_
-        _Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=81ms : TTL=64 : Dont Fragment=True : Buffer Size=32_
-        _Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=5ms : TTL=64 : Dont Fragment=True : Buffer Size=32_
-        _Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=4ms : TTL=64 : Dont Fragment=True : Buffer Size=32_
-        _Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=6ms : TTL=64 : Dont Fragment=True : Buffer Size=32_
+*** Ping Replies ***
+        Failure : Reply from 192.168.8.104 : Status=TimedOut
+        Failure : Reply from 192.168.8.104 : Status=TimedOut
+        Failure : Reply from 192.168.8.104 : Status=TimedOut
+        Failure : Reply from 192.168.8.104 : Status=TimedOut
+        Failure : Reply from 192.168.8.104 : Status=TimedOut
+        Failure : Reply from 192.168.8.104 : Status=TimedOut
+        Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=81ms : TTL=64 : Dont Fragment=True : Buffer Size=32
+        Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=5ms : TTL=64 : Dont Fragment=True : Buffer Size=32
+        Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=4ms : TTL=64 : Dont Fragment=True : Buffer Size=32
+        Success : Reply from 192.168.8.104 (192.168.8.104) : Status=Success : Trip=6ms : TTL=64 : Dont Fragment=True : Buffer Size=32
 
 
-_Email originated from host: WORKGROUP\PAULKOLOZSV38D1_
+Email originated from host: WORKGROUP\PAULKOLOZSV38D1
