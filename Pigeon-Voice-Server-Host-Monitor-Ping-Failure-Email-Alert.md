@@ -27,9 +27,9 @@ Below is a sample email alert that was sent where more than 5 pings failed out o
 >Ping Request Data: Pigeon Voice Server ICMP echo!!!
 
 > *** Ping Response Results ***
->         Succeeded: 4
+>Succeeded: 4
 >
->         Failed: 6
+>Failed: 6
 >
 
 > *** Ping Replies ***
