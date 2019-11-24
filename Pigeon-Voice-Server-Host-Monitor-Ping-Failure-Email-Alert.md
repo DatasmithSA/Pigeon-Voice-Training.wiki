@@ -35,6 +35,7 @@ Below is a sample email alert that was sent where more than 5 pings failed out o
 >
 >
 > *** Ping Replies ***
+>
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
 >
 >Failure : Reply from 192.168.8.104 : Status=TimedOut
