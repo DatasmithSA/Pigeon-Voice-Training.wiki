@@ -2,6 +2,8 @@ The Host Monitor Job can be used to identify and diagnose network failures betwe
 
 One can set the number of pings to perform per execution of the Host Monitor Job. For example the Host Monitor should ping the host (e.g. WMS) 10 times every 30 seconds. An email alert failure threshold can also be set to determine when to trigger an email. For example if the threshold is 5, it will fire off an email alert if 5 or more pings out of the 10 failed. 
 
+The Host Monitor settings as well as the ping replies  are included in the email. The name of the host running the Pigeon Voice Server is also included in the email alert in order to determine on which server the error occurred. 
+
 Below is a sample email alert that was sent where more than 5 pings failed out of 10. Which would be a a good indication that the network is down or unstable.
 
 >Pigeon Voice Server - Host Monitor - Ping Failure
