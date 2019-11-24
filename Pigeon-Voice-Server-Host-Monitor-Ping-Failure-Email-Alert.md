@@ -7,7 +7,7 @@ Below is a sample email alert that was sent where more than 5 pings failed out o
 >Pigeon Voice Server - Host Monitor - Ping Failure
 >
 >*** Host Monitor Settings ***
-
+>
 >Host Monitor Job Execution Interval: 10000ms
 >
 >Ping Requests Per Job Execution: 10
@@ -25,7 +25,7 @@ Below is a sample email alert that was sent where more than 5 pings failed out o
 >Ping Request Timeout: 1000ms
 >
 >Ping Request Data: Pigeon Voice Server ICMP echo!!!
-
+>
 > *** Ping Response Results ***
 >Succeeded: 4
 >
