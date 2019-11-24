@@ -2,10 +2,10 @@ If email notifications are enabled on the Pigeon Voice Server, it will trigger a
 
 Below is an example of such an email alert:
 
-_This is a test error._
+> This is a test error.
 
-   _at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.ExecuteAgent(TcpClient client, NetworkStream networkStream, PVDatabaseContext entityContext, PVSocketRequest request, PVLutResponse response) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 218_
-   _at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.OnClientConnectionAccepted(TcpClient client) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 156_
+> at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.ExecuteAgent(TcpClient client, NetworkStream networkStream, PVDatabaseContext entityContext, PVSocketRequest request, PVLutResponse response) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 218_
+>    _at Pigeon.Voice.SDK.Sockets.LUT.PVLutSocketServer.OnClientConnectionAccepted(TcpClient client) in C:\Docs\Git\Pigeon-Voice\source\trunk\Pigeon.Voice\Pigeon.Voice.SDK\Sockets\LUT\PVLutSocketServer.cs:line 156
 
 > *** Event Details ***
 
